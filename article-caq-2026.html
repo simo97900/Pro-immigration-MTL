@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CAQ Québec 2026 : Nouveaux délais et procédures — Pro Immigration Montréal</title>
+  <meta name="description" content="CAQ Québec 2026 : délais réduits à 4–6 semaines, numérisation MIFI, conditions d'admissibilité, pièces requises et stratégie de dépôt. Analyse par Mohamed Rachid Trissia, CRIC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-950:#030D1F; --navy-900:#0B1E3D; --navy-800:#112B54; --navy-700:#1a3a6b;
+      --navy-600:#2352A0; --navy-500:#2E6BC9; --navy-300:#7EB3F0; --navy-200:#B8D4F8;
+      --navy-100:#DDEEFF; --navy-50:#F0F7FF;
+      --gold-700:#92680A; --gold-600:#B8860B; --gold-500:#C5A059; --gold-400:#D4B07A;
+      --gold-300:#E2C896; --gold-100:#FDF3D7; --gold-50:#FFFDF0;
+      --slate-900:#0F172A; --slate-700:#334155; --slate-600:#475569; --slate-500:#64748B;
+      --slate-400:#94A3B8; --slate-200:#E2E8F0; --slate-100:#F1F5F9; --slate-50:#F8FAFC;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--slate-900); background: #fff; line-height: 1.7; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+
+    /* HEADER */
+    header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: var(--navy-950); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 0 2rem; }
+    .header-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 2rem; }
+    .logo a { text-decoration: none; display: flex; align-items: center; gap: 12px; }
+    .logo-icon { width: 36px; height: 36px; border-radius: 9px; background: var(--navy-700); display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 4px; flex-shrink: 0; }
+    .logo-icon img { width: 100%; height: 100%; object-fit: contain; }
+    .logo-main { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: #fff; line-height: 1.1; }
+    .logo-sub { font-family: 'Space Grotesk', sans-serif; font-size: 0.65rem; color: var(--gold-300); letter-spacing: 0.12em; text-transform: uppercase; }
+    nav { display: flex; align-items: center; gap: 0.25rem; }
+    nav a { color: var(--slate-400); text-decoration: none; font-size: 0.875rem; font-weight: 500; padding: 0.4rem 0.75rem; border-radius: 6px; transition: all 0.2s; }
+    nav a:hover { color: #fff; background: rgba(255,255,255,0.07); }
+    .header-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .btn-eval { background: linear-gradient(135deg, var(--gold-500), var(--gold-400)); color: var(--navy-950); font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.82rem; padding: 0.5rem 1.1rem; border-radius: 8px; text-decoration: none; transition: all 0.2s; white-space: nowrap; }
+    .btn-eval:hover { transform: translateY(-1px); }
+    .btn-lang { color: var(--slate-400); font-family: 'Space Grotesk', sans-serif; font-size: 0.8rem; font-weight: 600; text-decoration: none; border: 1px solid rgba(255,255,255,0.15); padding: 0.35rem 0.7rem; border-radius: 6px; transition: all 0.2s; }
+    .btn-lang:hover { color: #fff; border-color: rgba(255,255,255,0.4); }
+
+    /* ARTICLE HERO */
+    .article-hero {
+      background: linear-gradient(150deg, var(--navy-950) 0%, var(--navy-900) 50%, var(--navy-800) 100%);
+      padding: 130px 2rem 64px; position: relative; overflow: hidden;
+    }
+    .article-hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 70% 50% at 50% 100%, rgba(35,82,160,.25) 0%, transparent 70%); }
+    .article-hero-inner { max-width: 860px; margin: 0 auto; position: relative; z-index: 1; }
+    .breadcrumb { font-family: 'Space Grotesk', sans-serif; font-size: 0.78rem; color: rgba(180,200,230,.5); margin-bottom: 1.5rem; }
+    .breadcrumb a { color: rgba(180,200,230,.6); text-decoration: none; }
+    .breadcrumb a:hover { color: var(--gold-300); }
+    .article-tag { display: inline-block; font-family: 'Space Grotesk', sans-serif; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; background: rgba(197,160,89,.15); border: 1px solid rgba(212,176,122,.35); color: var(--gold-300); padding: 0.3rem 0.9rem; border-radius: 50px; margin-bottom: 1.25rem; }
+    .article-hero h1 { font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 900; color: #fff; line-height: 1.15; margin-bottom: 1.25rem; }
+    .article-meta { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; font-family: 'Space Grotesk', sans-serif; font-size: 0.8rem; color: rgba(180,200,230,.6); }
+    .article-meta-author { display: flex; align-items: center; gap: 0.5rem; }
+    .article-meta-author strong { color: var(--gold-300); }
+    .article-hero-stats { display: flex; gap: 1.5rem; margin-top: 2rem; flex-wrap: wrap; }
+    .hero-stat-pill { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 10px; padding: 0.75rem 1.25rem; text-align: center; }
+    .hero-stat-pill .val { font-family: 'Space Grotesk', sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--gold-300); display: block; }
+    .hero-stat-pill .lbl { font-size: 0.72rem; color: rgba(180,200,230,.55); margin-top: 2px; }
+
+    /* ARTICLE BODY */
+    article { max-width: 780px; margin: 0 auto; padding: 4rem 2rem 5rem; }
+    article h2 { font-size: 1.6rem; font-weight: 700; color: var(--navy-900); margin: 3rem 0 1rem; line-height: 1.25; }
+    article h3 { font-size: 1.2rem; font-weight: 700; color: var(--navy-800); margin: 2rem 0 0.75rem; }
+    article p { font-size: 1rem; color: var(--slate-700); line-height: 1.8; margin-bottom: 1.25rem; }
+    article ul, article ol { margin: 1rem 0 1.5rem 1.5rem; }
+    article li { font-size: 0.95rem; color: var(--slate-700); line-height: 1.75; margin-bottom: 0.5rem; }
+    article strong { color: var(--navy-900); }
+    article a { color: var(--navy-600); text-decoration: underline; }
+
+    .lead { font-size: 1.15rem !important; color: var(--slate-600) !important; line-height: 1.85 !important; font-weight: 400; border-left: 3px solid var(--gold-400); padding-left: 1.25rem; margin-bottom: 2.5rem !important; }
+
+    .data-table { width: 100%; border-collapse: collapse; border-radius: 12px; overflow: hidden; margin: 1.5rem 0 2rem; }
+    .data-table th { background: var(--navy-900); color: #fff; font-family: 'Space Grotesk', sans-serif; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 0.85rem 1.25rem; text-align: left; }
+    .data-table td { padding: 0.75rem 1.25rem; font-size: 0.875rem; color: var(--slate-700); border-bottom: 1px solid var(--slate-200); background: #fff; }
+    .data-table tr:nth-child(even) td { background: var(--slate-50); }
+    .data-table td:first-child { font-weight: 600; color: var(--navy-900); }
+    .score-high { color: #dc2626; font-weight: 700; }
+    .score-low { color: #16a34a; font-weight: 700; }
+
+    .callout { background: linear-gradient(135deg, var(--navy-900), var(--navy-800)); border-radius: 14px; padding: 2rem; margin: 2rem 0; color: #fff; }
+    .callout h3 { color: var(--gold-300); font-size: 1.1rem; margin-bottom: 0.75rem; margin-top: 0; }
+    .callout p { color: var(--navy-200); font-size: 0.9rem; line-height: 1.7; margin-bottom: 0; }
+
+    .tip-box { background: var(--navy-50); border: 1px solid var(--navy-100); border-left: 4px solid var(--navy-500); border-radius: 0 12px 12px 0; padding: 1.25rem 1.5rem; margin: 1.5rem 0; }
+    .tip-box p { font-size: 0.9rem; color: var(--slate-700); line-height: 1.65; margin: 0; }
+    .tip-box strong { color: var(--navy-800); }
+
+    .article-cta { background: linear-gradient(135deg, var(--navy-950), var(--navy-900)); border-radius: 16px; padding: 2.5rem; text-align: center; margin-top: 4rem; border: 1px solid rgba(255,255,255,.08); }
+    .article-cta h3 { color: #fff; font-size: 1.4rem; margin-bottom: 0.75rem; }
+    .article-cta p { color: var(--navy-200); font-size: 0.9rem; margin-bottom: 1.5rem; line-height: 1.7; }
+    .btn-primary { background: linear-gradient(135deg, var(--gold-500), var(--gold-400)); color: var(--navy-950); font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.95rem; padding: 0.85rem 2rem; border-radius: 10px; text-decoration: none; display: inline-block; transition: all 0.2s; }
+    .btn-primary:hover { transform: translateY(-2px); }
+    .btn-secondary { background: transparent; border: 2px solid rgba(255,255,255,.25); color: #fff; font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 0.95rem; padding: 0.85rem 2rem; border-radius: 10px; text-decoration: none; display: inline-block; transition: all 0.2s; margin-left: 1rem; }
+    .btn-secondary:hover { border-color: rgba(255,255,255,.6); }
+
+    /* FOOTER */
+    footer { background: var(--navy-950); color: #fff; padding: 3rem 2rem 2rem; }
+    .footer-inner { max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; }
+    .footer-logo { display: flex; align-items: center; gap: 12px; }
+    .footer-logo-icon { width: 36px; height: 36px; border-radius: 9px; background: var(--navy-700); display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 4px; }
+    .footer-logo-icon img { width: 100%; height: 100%; object-fit: contain; }
+    .footer-logo-main { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 700; color: #fff; }
+    .footer-logo-sub { font-family: 'Space Grotesk', sans-serif; font-size: 0.62rem; color: var(--gold-300); letter-spacing: 0.12em; text-transform: uppercase; }
+    .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+    .footer-links a { font-size: 0.82rem; color: rgba(180,200,230,.5); text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: #fff; }
+    .footer-copy { font-size: 0.75rem; color: rgba(180,200,230,.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.06); text-align: center; }
+
+    @media (max-width: 768px) {
+      nav { display: none; }
+      .article-hero-stats { gap: 0.75rem; }
+      .btn-secondary { margin-left: 0; margin-top: 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <a href="index.html">
+        <div class="logo-icon"><img src="assets/images/logo.png" alt="Pro Immigration" onerror="this.style.display='none';this.parentElement.innerHTML='🍁';"></div>
+        <div><div class="logo-main">Pro Immigration</div><div class="logo-sub">Montréal · Canada</div></div>
+      </a>
+    </div>
+    <nav>
+      <a href="index.html#services">Services</a>
+      <a href="entree-express.html">Entrée Express</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="index.html#tarifs" class="btn-eval">Consultation — 160$ CAD</a>
+      <a href="en.html" class="btn-lang">EN</a>
+    </div>
+  </div>
+</header>
+
+<!-- ARTICLE HERO -->
+<div class="article-hero">
+  <div class="article-hero-inner">
+    <div class="breadcrumb">
+      <a href="index.html">Accueil</a> › <a href="actualites.html">Actualités</a> › CAQ Québec 2026
+    </div>
+    <div class="article-tag">Permis d'études · Mars 2026</div>
+    <h1>CAQ Québec 2026 :<br>Nouveaux délais et procédures</h1>
+    <div class="article-meta">
+      <div class="article-meta-author">Par <strong>Mohamed Rachid Trissia</strong>, CRIC · CCIC R420535</div>
+      <span>Mars 2026</span>
+      <span>Lecture : 7 min</span>
+    </div>
+    <div class="article-hero-stats">
+      <div class="hero-stat-pill"><span class="val">4–6 sem.</span><span class="lbl">Délai de traitement CAQ</span></div>
+      <div class="hero-stat-pill"><span class="val">100%</span><span class="lbl">Demandes numérisées MIFI</span></div>
+      <div class="hero-stat-pill"><span class="val">2 étapes</span><span class="lbl">CAQ puis permis IRCC</span></div>
+      <div class="hero-stat-pill"><span class="val">0$</span><span class="lbl">Frais MIFI dès sept. 2025</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ARTICLE BODY -->
+<article>
+
+  <p class="lead">
+    Le Certificat d'Acceptation du Québec (CAQ) est une étape incontournable pour tout étudiant international souhaitant étudier au Québec. En 2026, le MIFI a modernisé ses procédures : délais réduits, plateforme entièrement numérique et nouvelles exigences. Voici tout ce qu'il faut savoir avant de déposer votre demande.
+  </p>
+
+  <h2>1. Qu'est-ce que le CAQ et pourquoi est-il obligatoire ?</h2>
+
+  <p>Le Certificat d'Acceptation du Québec (CAQ) est un document provincial émis par le ministère de l'Immigration, de la Francisation et de l'Intégration (MIFI) du Québec. Il est obligatoire pour tout ressortissant étranger souhaitant effectuer des études de plus de six mois au Québec — que ce soit dans un établissement secondaire, collégial (cégep) ou universitaire.</p>
+
+  <p>Le CAQ s'inscrit dans le cadre de l'Accord Canada-Québec de 1991, qui confère à la province un pouvoir de sélection de ses immigrants et de ses étudiants étrangers. Contrairement aux autres provinces canadiennes, le Québec exige ce certificat provincial <em>en plus</em> du permis d'études fédéral délivré par IRCC (Immigration, Réfugiés et Citoyenneté Canada).</p>
+
+  <p>Sans CAQ en cours de validité, il est impossible d'obtenir un permis d'études canadien pour étudier au Québec. L'ordre des démarches est donc impératif : CAQ (MIFI) en premier, puis permis d'études (IRCC) ensuite.</p>
+
+  <h2>2. Les nouveautés 2025–2026 : numérisation et délais accélérés</h2>
+
+  <p>Le MIFI a opéré une transformation majeure de ses processus administratifs depuis le second semestre 2025, avec des impacts directs sur les demandeurs de CAQ :</p>
+
+  <h3>2a. Plateforme entièrement numérique</h3>
+  <p>Depuis septembre 2025, toutes les demandes de CAQ doivent être soumises en ligne via le Portail officiel Mon projet Québec (MPQ). Les dossiers papier ne sont plus acceptés. Cette numérisation complète a permis plusieurs améliorations concrètes :</p>
+  <ul>
+    <li>Suivi en temps réel de l'avancement du dossier</li>
+    <li>Téléversement sécurisé des documents justificatifs</li>
+    <li>Notifications automatiques par courriel à chaque étape</li>
+    <li>Réduction des délais de communication entre le demandeur et les agents MIFI</li>
+    <li>Élimination des risques de perte de documents postaux</li>
+  </ul>
+
+  <h3>2b. Frais de traitement supprimés</h3>
+  <p>Depuis septembre 2025, les frais gouvernementaux pour la demande de CAQ ont été supprimés. Cette mesure, applaudie par les associations étudiantes, vise à réduire les obstacles financiers pour les étudiants internationaux souhaitant choisir le Québec. Attention : des frais d'agent (si vous passez par un consultant) restent applicables, mais les frais MIFI eux-mêmes sont nuls.</p>
+
+  <h3>2c. Délais réduits à 4–6 semaines</h3>
+  <p>Grâce à la numérisation et à une réorganisation interne des équipes de traitement, les délais officiels pour une demande de CAQ en 2026 sont désormais de <strong>4 à 6 semaines</strong> pour les dossiers complets et conformes. Les dossiers incomplets ou présentant des irrégularités peuvent entraîner des délais de 10 à 14 semaines supplémentaires — d'où l'importance capitale de la qualité du dossier initial.</p>
+
+  <div class="callout">
+    <h3>Planifiez votre dépôt de demande</h3>
+    <p>Pour une rentrée en septembre, le dépôt de la demande de CAQ doit idéalement avoir lieu avant la fin mai. Pour une rentrée en janvier, visez un dépôt avant la fin octobre. Comptez ensuite 3 à 5 semaines supplémentaires pour le permis d'études IRCC après réception du CAQ.</p>
+  </div>
+
+  <h2>3. Conditions d'admissibilité au CAQ</h2>
+
+  <p>Pour obtenir un CAQ, le demandeur doit satisfaire à l'ensemble des critères suivants établis par le MIFI :</p>
+
+  <table class="data-table">
+    <thead>
+      <tr><th>Critère</th><th>Exigence MIFI</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Admission scolaire</td><td>Lettre d'admission officielle d'un établissement québécois autorisé</td></tr>
+      <tr><td>Ressources financières</td><td>Preuve de fonds suffisants (frais de scolarité + 10 000 $/an minimum pour subsistance)</td></tr>
+      <tr><td>Bonne moralité</td><td>Casier judiciaire vierge (certificat de bonne conduite requis selon le pays)</td></tr>
+      <tr><td>Santé</td><td>Examen médical si séjour supérieur à 6 mois dans certains pays</td></tr>
+      <tr><td>Intention de retour</td><td>Démonstration d'attaches dans le pays d'origine (emploi, famille, biens)</td></tr>
+      <tr><td>Programme autorisé</td><td>Études à temps plein dans un établissement inscrit au registre MIFI</td></tr>
+    </tbody>
+  </table>
+
+  <h2>4. Pièces justificatives requises</h2>
+
+  <p>Un dossier CAQ complet comprend les documents suivants. Tout document manquant entraîne automatiquement une demande de complément d'information et allonge considérablement les délais :</p>
+
+  <ul>
+    <li><strong>Formulaire de demande CAQ</strong> dûment rempli via le portail Mon projet Québec</li>
+    <li><strong>Passeport valide</strong> — avec une validité d'au moins 6 mois après la fin des études prévues</li>
+    <li><strong>Lettre d'admission</strong> de l'établissement québécois (originale, en français ou avec traduction certifiée)</li>
+    <li><strong>Preuve de ressources financières</strong> — relevés bancaires des 3 à 6 derniers mois, ou lettre de parrainage familial avec preuve de revenus</li>
+    <li><strong>Photos d'identité</strong> conformes aux normes canadiennes (fond blanc, dimensions précises)</li>
+    <li><strong>Casier judiciaire / certificat de bonne conduite</strong> des pays de résidence des 10 dernières années</li>
+    <li><strong>Preuve d'assurance maladie</strong> valide pour toute la durée du séjour</li>
+    <li><strong>Curriculum Vitae ou relevés de notes</strong> des études antérieures (selon le niveau d'études)</li>
+    <li><strong>Déclaration d'intention</strong> expliquant le choix du Québec et les projets après les études (recommandé)</li>
+  </ul>
+
+  <div class="tip-box">
+    <p><strong>Conseil pratique :</strong> Tous les documents dans une langue autre que le français ou l'anglais doivent être accompagnés d'une traduction certifiée par un traducteur agréé. Le MIFI n'accepte pas les traductions non certifiées, même si elles sont faites par un professionnel bilingue.</p>
+  </div>
+
+  <h2>5. Erreurs fréquentes et comment les éviter</h2>
+
+  <p>L'analyse de centaines de dossiers traités par notre cabinet révèle cinq catégories d'erreurs qui représentent la quasi-totalité des refus ou délais prolongés :</p>
+
+  <h3>Erreur 1 : Relevés bancaires insuffisants ou mal présentés</h3>
+  <p>Le MIFI exige une preuve de liquidités disponibles, pas seulement d'actifs. Des relevés montrant un solde faible récemment « gonflé » par un virement important sont souvent refusés. Présentez des relevés sur 3 à 6 mois montrant une stabilité financière réelle.</p>
+
+  <h3>Erreur 2 : Lettre d'admission conditionnelle</h3>
+  <p>Une lettre d'admission « sous réserve » (à condition de fournir des relevés finaux, de payer les frais, etc.) n'est pas suffisante. Le MIFI exige une lettre d'admission inconditionnelle. Assurez-vous d'avoir rempli toutes les conditions préalables avant de déposer votre CAQ.</p>
+
+  <h3>Erreur 3 : Attaches insuffisantes dans le pays d'origine</h3>
+  <p>Si vous ne démontrez pas que vous avez des raisons de retourner dans votre pays après vos études (emploi, famille, propriété, etc.), le MIFI peut refuser le CAQ en estimant que vous ne respecterez pas votre engagement à quitter le Canada. Un plan de retour explicite dans votre lettre de motivation aide considérablement.</p>
+
+  <h3>Erreur 4 : Dossier déposé trop tard</h3>
+  <p>De nombreux étudiants sous-estiment le temps nécessaire pour obtenir le CAQ et le permis d'études. Même avec des délais de 4–6 semaines pour le CAQ, il faut ensuite attendre le permis IRCC (3–8 semaines supplémentaires). Planifiez au minimum 3 mois avant votre date d'entrée souhaitée.</p>
+
+  <h3>Erreur 5 : Incohérences entre les documents</h3>
+  <p>Les agents MIFI vérifient la cohérence de l'ensemble du dossier. Une adresse différente sur le passeport et les relevés bancaires, ou des dates incohérentes entre la lettre d'admission et les cours déclarés, peut entraîner une demande de clarification ou un refus.</p>
+
+  <h2>6. Stratégie de dépôt optimal</h2>
+
+  <p>Pour maximiser vos chances d'approbation rapide, suivez cette séquence stratégique :</p>
+
+  <ol>
+    <li><strong>Obtenir d'abord la lettre d'admission inconditionnelle</strong> — ne commencez pas la demande CAQ avant d'avoir ce document définitif</li>
+    <li><strong>Rassembler tous les documents en amont</strong> — ne déposez le dossier que lorsqu'il est complet à 100%</li>
+    <li><strong>Préparer une lettre de motivation solide</strong> — expliquant votre projet d'études, votre choix du Québec et vos intentions après les études</li>
+    <li><strong>Vérifier la conformité de chaque document</strong> — dates de validité, certifications, traductions, format des photos</li>
+    <li><strong>Déposer via Mon projet Québec</strong> — en conservant tous les accusés de réception et numéros de dossier</li>
+    <li><strong>Surveiller activement le portail</strong> — répondre dans les 48 heures à toute demande complémentaire pour éviter le classement du dossier</li>
+  </ol>
+
+  <h2>7. Lien entre le CAQ et le permis d'études IRCC</h2>
+
+  <p>Le CAQ est une condition nécessaire mais non suffisante pour étudier au Québec. Après l'obtention du CAQ, vous devez impérativement déposer une demande de permis d'études auprès d'IRCC. Les deux documents doivent être valides simultanément pendant toute la durée de vos études.</p>
+
+  <p>Points clés sur la relation CAQ / permis d'études :</p>
+  <ul>
+    <li>Le permis d'études IRCC est refusé si le CAQ a expiré ou est absent</li>
+    <li>Si vous changez d'établissement au Québec, vous devez obtenir un nouveau CAQ — même si votre permis d'études IRCC est encore valide</li>
+    <li>Le CAQ et le permis d'études doivent indiquer le même programme et le même établissement</li>
+    <li>En cas de prolongation des études, les deux documents doivent être renouvelés</li>
+    <li>Le CAQ ne remplace pas et ne vaut pas permis d'études — ce sont deux autorisations distinctes</li>
+  </ul>
+
+  <div class="tip-box">
+    <p><strong>À retenir :</strong> Le permis d'études d'IRCC peut désormais être demandé en ligne, avec un délai de traitement de 3 à 8 semaines selon les volumes et la nationalité du demandeur. Prévoyez cette étape supplémentaire dans votre planification globale.</p>
+  </div>
+
+  <div class="article-cta">
+    <h3>Obtenez un dossier CAQ irréprochable</h3>
+    <p>Mohamed Rachid Trissia, CRIC inscrit CCIC R420535, vérifie et optimise votre dossier CAQ pour maximiser vos chances d'approbation rapide et éviter tout refus ou délai inutile.</p>
+    <a href="index.html#tarifs" class="btn-primary">Consultation initiale — 160$ CAD</a>
+    <a href="actualites.html" class="btn-secondary">Retour aux actualités →</a>
+  </div>
+
+</article>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <div class="footer-logo-icon"><img src="assets/images/logo.png" alt="Pro Immigration" onerror="this.style.display='none';this.parentElement.innerHTML='🍁';"></div>
+      <div><div class="footer-logo-main">Pro Immigration</div><div class="footer-logo-sub">Montréal · Canada</div></div>
+    </div>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="entree-express.html">Entrée Express</a>
+      <a href="programmes-quebec.html">Programmes Québec</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </div>
+  <div class="footer-copy">
+    © 2026 Pro Immigration Montréal — Mohamed Rachid Trissia, CRIC · CCIC R420535 · MIFI Québec No. 11450
+  </div>
+</footer>
+
+</body>
+</html>

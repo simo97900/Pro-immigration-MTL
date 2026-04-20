@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Renouvellement Carte de Résident Permanent — Pro Immigration Montréal</title>
+<meta name="description" content="Renouvelez votre carte de résident permanent au Canada. Formulaire IMM 5444, règle des 730 jours, délai urgent. Cabinet CRIC à Montréal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy-950:#030D1F; --navy-900:#0B1E3D; --navy-800:#112B54; --navy-700:#1a3a6b;
+  --navy-600:#2352A0; --navy-500:#2E6BC9; --navy-300:#7EB3F0; --navy-200:#B8D4F8;
+  --navy-100:#DDEEFF; --navy-50:#F0F7FF;
+  --gold-700:#92680A; --gold-600:#B8860B; --gold-500:#C8960C; --gold-400:#E2AA10;
+  --gold-300:#F0C040; --gold-100:#FDF3D7; --gold-50:#FFFDF0;
+  --slate-700:#334155; --slate-600:#475569; --slate-500:#64748B; --slate-400:#94A3B8;
+  --slate-200:#E2E8F0; --slate-100:#F1F5F9; --slate-50:#F8FAFC;
+  --red-600:#DC2626; --red-50:#FEF2F2; --green-600:#16A34A;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;color:var(--slate-700);background:#fff;padding-bottom:70px;}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;}
+
+/* HEADER */
+#header{position:fixed;top:0;left:0;right:0;z-index:200;padding:0;transition:all .3s;}
+#header .nav-wrap{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:18px 28px;transition:all .3s;}
+#header.scrolled{background:rgba(3,13,31,.97);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(0,0,0,.3);}
+#header.scrolled .nav-wrap{padding:12px 28px;}
+.logo{display:flex;align-items:center;gap:12px;}
+.logo-icon{width:40px;height:40px;border-radius:10px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px;font-size:20px;}
+.logo-icon img{width:100%;height:100%;object-fit:contain;}
+.logo-main{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;color:#fff;line-height:1.2;}
+.logo-sub{font-size:9px;color:var(--gold-400);letter-spacing:.16em;text-transform:uppercase;font-weight:700;}
+.nav-links{display:flex;align-items:center;gap:4px;}
+.nav-links a{color:rgba(220,235,255,.8);font-size:13.5px;font-weight:500;padding:7px 13px;border-radius:8px;transition:all .2s;}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.08);}
+.nav-right{display:flex;align-items:center;gap:12px;}
+.lang-toggle{color:rgba(220,235,255,.6);font-size:12px;font-weight:600;padding:6px 12px;border:1px solid rgba(255,255,255,.15);border-radius:8px;transition:all .2s;}
+.lang-toggle:hover{color:#fff;border-color:rgba(255,255,255,.35);}
+.nav-cta{background:linear-gradient(135deg,var(--gold-600),var(--gold-400));color:#fff;font-size:13px;font-weight:600;padding:9px 18px;border-radius:10px;transition:all .2s;white-space:nowrap;}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(200,150,12,.35);}
+
+/* HERO */
+.hero{min-height:60vh;background:linear-gradient(160deg,var(--navy-950) 0%,var(--navy-900) 60%,var(--navy-800) 100%);display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 24px 80px;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(46,107,201,.18) 0%,transparent 70%);}
+.hero-content{position:relative;z-index:1;max-width:780px;}
+.hero h1{font-size:clamp(32px,5vw,54px);font-weight:900;color:#fff;line-height:1.12;margin-bottom:18px;}
+.hero p{font-size:clamp(15px,2.2vw,19px);color:rgba(200,220,255,.8);line-height:1.65;margin-bottom:28px;max-width:640px;margin-left:auto;margin-right:auto;}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(220,38,38,.15);border:1px solid rgba(220,38,38,.35);color:#f87171;font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;padding:8px 18px;border-radius:999px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:22px;}
+
+/* ALERT BANNER */
+.alert-banner{background:linear-gradient(135deg,#7f1d1d,#991b1b);border-left:5px solid #ef4444;padding:22px 32px;max-width:100%;}
+.alert-banner-inner{max-width:1100px;margin:0 auto;display:flex;align-items:flex-start;gap:16px;}
+.alert-icon{font-size:26px;flex-shrink:0;margin-top:2px;}
+.alert-text strong{display:block;font-size:17px;color:#fca5a5;font-weight:700;margin-bottom:6px;}
+.alert-text p{font-size:14px;color:rgba(252,165,165,.85);line-height:1.6;}
+
+/* SECTIONS */
+.section{padding:72px 24px;}
+.section-inner{max-width:1100px;margin:0 auto;}
+.section-white{background:#fff;}
+.section-slate{background:var(--slate-50);}
+.section-navy{background:var(--navy-950);}
+.section-red{background:linear-gradient(135deg,#1a0505,#2d0707);}
+
+.section-label{font-family:'Space Grotesk',sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-500);margin-bottom:10px;}
+.section-title{font-size:clamp(24px,3.5vw,36px);font-weight:700;margin-bottom:16px;line-height:1.2;}
+.section-subtitle{font-size:16px;color:var(--slate-600);line-height:1.7;margin-bottom:40px;max-width:640px;}
+.section-navy .section-label{color:var(--gold-400);}
+.section-navy .section-title{color:#fff;}
+.section-navy .section-subtitle{color:rgba(180,200,230,.7);}
+.section-red .section-title{color:#fff;}
+.section-red .section-subtitle{color:rgba(252,165,165,.85);}
+
+/* CARDS */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-top:36px;}
+.card{background:#fff;border:1px solid var(--slate-200);border-radius:16px;padding:28px;transition:all .25s;}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(0,0,0,.09);}
+.card-urgent{border-top:3px solid var(--red-600);}
+.card-warning{border-top:3px solid #f59e0b;}
+.card-ok{border-top:3px solid var(--green-600);}
+.card-tag{display:inline-block;font-family:'Space Grotesk',sans-serif;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:6px;margin-bottom:14px;}
+.tag-urgent{background:#fef2f2;color:var(--red-600);}
+.tag-warning{background:#fffbeb;color:#d97706;}
+.tag-info{background:var(--navy-50);color:var(--navy-600);}
+.card h3{font-size:18px;font-weight:700;margin-bottom:10px;color:var(--navy-900);}
+.card p{font-size:14px;color:var(--slate-600);line-height:1.65;}
+
+/* CHECKLIST */
+.checklist{list-style:none;display:flex;flex-direction:column;gap:12px;margin-top:32px;}
+.checklist li{display:flex;align-items:flex-start;gap:14px;padding:14px 18px;background:var(--slate-50);border-radius:10px;border:1px solid var(--slate-200);}
+.check-icon{width:22px;height:22px;border-radius:50%;background:var(--green-600);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;}
+.check-icon::after{content:'✓';color:#fff;font-size:12px;font-weight:700;}
+.checklist li span{font-size:14px;color:var(--slate-700);line-height:1.55;}
+
+/* FORM STEPS */
+.steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:36px;}
+.step-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:24px;position:relative;}
+.step-num{font-family:'Space Grotesk',sans-serif;font-size:36px;font-weight:700;color:var(--gold-400);opacity:.7;line-height:1;margin-bottom:12px;}
+.step-card h4{font-size:16px;font-weight:700;color:#fff;margin-bottom:8px;}
+.step-card p{font-size:13px;color:rgba(180,200,230,.7);line-height:1.6;}
+
+/* CALC BOX */
+.calc-box{background:#fff;border:1px solid var(--slate-200);border-radius:16px;padding:32px;margin-top:32px;}
+.calc-box h3{font-size:20px;font-weight:700;color:var(--navy-900);margin-bottom:20px;}
+.calc-example{background:var(--navy-50);border-left:4px solid var(--navy-500);border-radius:0 10px 10px 0;padding:18px 22px;margin:20px 0;font-size:14px;color:var(--navy-800);line-height:1.7;}
+.calc-warning{background:var(--red-50);border:1px solid rgba(220,38,38,.2);border-radius:10px;padding:16px 20px;margin-top:20px;font-size:14px;color:#991b1b;line-height:1.6;}
+
+/* URGENCY CTA */
+.urgency-cta{text-align:center;padding:64px 24px;}
+.urgency-cta h2{font-size:clamp(22px,3.5vw,34px);font-weight:700;color:#fff;margin-bottom:16px;line-height:1.3;}
+.urgency-cta p{font-size:16px;color:rgba(252,165,165,.85);margin-bottom:32px;}
+.btn-primary{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--gold-600),var(--gold-400));color:#fff;font-size:15px;font-weight:700;padding:14px 32px;border-radius:12px;transition:all .25s;white-space:nowrap;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(200,150,12,.4);}
+.btn-red{background:linear-gradient(135deg,#dc2626,#b91c1c);}
+.btn-red:hover{box-shadow:0 8px 24px rgba(220,38,38,.4);}
+.btn-wa{background:linear-gradient(135deg,#16a34a,#15803d);}
+.btn-wa:hover{box-shadow:0 8px 24px rgba(22,163,74,.4);}
+.btn-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:8px;}
+.phone-big{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,5vw,44px);font-weight:700;color:var(--gold-300);margin:16px 0;}
+
+/* GOLD CTA */
+.gold-cta{background:linear-gradient(135deg,var(--gold-700),var(--gold-600));padding:64px 24px;text-align:center;}
+.gold-cta h2{font-size:clamp(22px,3.5vw,32px);font-weight:700;color:#fff;margin-bottom:12px;}
+.gold-cta p{font-size:16px;color:rgba(255,255,255,.85);margin-bottom:28px;}
+.btn-white{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--gold-700);font-size:15px;font-weight:700;padding:14px 32px;border-radius:12px;transition:all .25s;}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.15);}
+
+/* TABLE */
+table{width:100%;border-collapse:collapse;margin-top:24px;font-size:14px;}
+th{background:var(--navy-800);color:var(--gold-300);font-family:'Space Grotesk',sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:12px 16px;text-align:left;}
+td{padding:14px 16px;border-bottom:1px solid var(--slate-200);color:var(--slate-700);line-height:1.5;}
+tr:nth-child(even) td{background:var(--slate-50);}
+
+/* FOOTER */
+footer{background:var(--navy-950);color:rgba(180,200,230,.6);font-size:13px;line-height:1.7;}
+.footer-main{max-width:1200px;margin:0 auto;padding:56px 28px 36px;display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;}
+.footer-brand p{font-size:13px;color:rgba(180,200,230,.55);line-height:1.7;margin-bottom:18px;}
+.footer-contact-list{list-style:none;display:flex;flex-direction:column;gap:8px;}
+.footer-contact-list li{display:flex;align-items:flex-start;gap:8px;font-size:13px;color:rgba(180,200,230,.55);}
+.footer-col h5{font-family:'Playfair Display',serif;font-size:14px;font-weight:700;color:rgba(200,220,255,.8);margin-bottom:14px;}
+.footer-col a{display:block;font-size:13px;color:rgba(180,200,230,.55);padding:3px 0;transition:color .2s;}
+.footer-col a:hover{color:var(--gold-300);}
+
+/* BREADCRUMB */
+.breadcrumb{font-size:12px;color:rgba(255,255,255,.5);margin-bottom:16px;}
+.breadcrumb a{color:rgba(255,255,255,.5);transition:color .2s;}
+.breadcrumb a:hover{color:rgba(255,255,255,.8);}
+
+/* INFO ROW */
+.info-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:36px;}
+.info-item{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:20px;text-align:center;}
+.info-item .info-val{font-family:'Space Grotesk',sans-serif;font-size:28px;font-weight:700;color:var(--gold-300);display:block;margin-bottom:6px;}
+.info-item .info-label{font-size:12px;color:rgba(180,200,230,.6);}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .nav-links{display:none;}
+  .footer-main{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:600px){
+  #header .nav-wrap{padding:14px 18px;}
+  .footer-main{grid-template-columns:1fr;}
+  .section{padding:52px 18px;}
+  .btn-row{flex-direction:column;align-items:center;}
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo">
+      <div class="logo-icon"><img src="assets/images/logo.png" alt="Pro Immigration" onerror="this.style.display='none';this.parentElement.innerHTML='🍁';"></div>
+      <div><div class="logo-main">Pro Immigration</div><div class="logo-sub">Montréal · Canada</div></div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html#services">Services</a>
+      <a href="index.html#processus">Processus</a>
+      <a href="index.html#cabinet">Le Cabinet</a>
+      <a href="index.html#tarifs">Tarifs</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="en.html" class="lang-toggle">EN</a>
+      <a href="index.html#evaluation" class="nav-cta">Évaluer mon profil</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <nav class="breadcrumb"><a href="index.html">Accueil</a> › <a href="index.html#services">Services</a> › Carte RP</nav>
+    <div class="badge">⚠️ 730 jours · IMM 5444 · URGENT</div>
+    <h1>Renouvellement de la<br>Carte de Résident Permanent</h1>
+    <p>Votre carte RP expire bientôt&nbsp;? Agissez avant — sans carte valide, vous ne pouvez pas rentrer au Canada par avion ou par bateau.</p>
+    <div class="btn-row">
+      <a href="index.html#tarifs" class="btn-primary btn-red">Consultation urgente →</a>
+      <a href="index.html#evaluation" class="btn-primary" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);">Évaluer mon dossier</a>
+    </div>
+  </div>
+</section>
+
+<!-- ALERT BANNER -->
+<div class="alert-banner">
+  <div class="alert-banner-inner">
+    <span class="alert-icon">⚠️</span>
+    <div class="alert-text">
+      <strong>IMPORTANT : Votre carte RP ne prouve pas votre statut — elle prouve votre droit de voyager.</strong>
+      <p>La carte de résident permanent ne confirme pas en soi votre statut de résident permanent. Elle sert uniquement à prouver votre droit de re-entrer au Canada à bord d'un avion ou d'un bateau. Même si votre carte est expirée, vous pouvez toujours être résident permanent — mais vous ne pourrez pas embarquer sur un vol international à destination du Canada sans une carte valide ou un titre de voyage pour résident permanent (PRVT).</p>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 1 — L'OBLIGATION DE RÉSIDENCE -->
+<section class="section section-white">
+  <div class="section-inner">
+    <div class="section-label">Règle fondamentale</div>
+    <h2 class="section-title">L'obligation de résidence : la règle des 730 jours</h2>
+    <p class="section-subtitle">Pour conserver votre statut de résident permanent, vous devez remplir une obligation de résidence minimale fixée par la loi canadienne.</p>
+
+    <div class="info-row" style="margin-bottom:36px;">
+      <div class="info-item">
+        <span class="info-val">730</span>
+        <span class="info-label">jours minimum requis dans toute période de 5 ans</span>
+      </div>
+      <div class="info-item">
+        <span class="info-val">5 ans</span>
+        <span class="info-label">période de référence glissante</span>
+      </div>
+      <div class="info-item">
+        <span class="info-val">2 ans</span>
+        <span class="info-label">équivalent en années civiles</span>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:16px;">
+      <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:26px;">
+        <h3 style="color:#166534;font-size:17px;margin-bottom:14px;">✅ Ce qui compte</h3>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+          <li style="font-size:14px;color:#166534;display:flex;gap:8px;"><span>✓</span><span>Jours passés physiquement au Canada</span></li>
+          <li style="font-size:14px;color:#166534;display:flex;gap:8px;"><span>✓</span><span>Jours à l'étranger en accompagnement d'un citoyen canadien (conjoint ou parent)</span></li>
+          <li style="font-size:14px;color:#166534;display:flex;gap:8px;"><span>✓</span><span>Jours à l'étranger dans le cadre d'un emploi direct pour une entreprise canadienne</span></li>
+          <li style="font-size:14px;color:#166534;display:flex;gap:8px;"><span>✓</span><span>Jours à l'étranger accompagnant un RP en emploi pour une entreprise canadienne (conjoint/enfant)</span></li>
+        </ul>
+      </div>
+      <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:14px;padding:26px;">
+        <h3 style="color:#991b1b;font-size:17px;margin-bottom:14px;">❌ Ce qui ne compte pas</h3>
+        <ul style="list-style:none;display:flex;flex-direction:column;gap:10px;">
+          <li style="font-size:14px;color:#991b1b;display:flex;gap:8px;"><span>✗</span><span>Voyages touristiques ou vacances à l'étranger</span></li>
+          <li style="font-size:14px;color:#991b1b;display:flex;gap:8px;"><span>✗</span><span>Études à l'étranger (sauf si aussi employé par entreprise canadienne)</span></li>
+          <li style="font-size:14px;color:#991b1b;display:flex;gap:8px;"><span>✗</span><span>Travail pour une entreprise étrangère même si RP canadien</span></li>
+          <li style="font-size:14px;color:#991b1b;display:flex;gap:8px;"><span>✗</span><span>Séjours dans un autre pays pour raisons familiales non liées à un citoyen canadien</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2 — QUAND RENOUVELER -->
+<section class="section section-slate">
+  <div class="section-inner">
+    <div class="section-label">Timing</div>
+    <h2 class="section-title">Quand devez-vous renouveler votre carte RP&nbsp;?</h2>
+    <div class="cards-grid">
+      <div class="card card-ok">
+        <div class="card-tag tag-info">Situation idéale</div>
+        <h3>Carte expire dans moins de 6 mois</h3>
+        <p>C'est le moment optimal pour entamer votre renouvellement. Déposez votre demande maintenant pour éviter tout stress. Le délai de traitement standard est d'environ <strong>104 jours</strong> — commencer tôt vous protège.</p>
+        <div style="margin-top:16px;padding:12px;background:var(--navy-50);border-radius:8px;font-size:13px;color:var(--navy-700);font-weight:500;">→ Commencer le renouvellement dès maintenant</div>
+      </div>
+      <div class="card card-urgent">
+        <div class="card-tag tag-urgent">URGENT</div>
+        <h3>Carte déjà expirée</h3>
+        <p>Vous ne pouvez plus voyager à l'international en avion ou en bateau vers le Canada. Si vous êtes à l'étranger, vous avez besoin d'un <strong>Titre de voyage pour RP (PRVT)</strong>. Si vous êtes au Canada, déposez une demande de renouvellement immédiatement.</p>
+        <div style="margin-top:16px;padding:12px;background:#fef2f2;border-radius:8px;font-size:13px;color:var(--red-600);font-weight:500;">→ Consultation urgente requise</div>
+      </div>
+      <div class="card card-warning">
+        <div class="card-tag tag-warning">Attention</div>
+        <h3>Longue absence prévue ou en cours</h3>
+        <p>Si vous prévoyez passer plus de 6 mois à l'étranger, ou si vous êtes déjà à l'étranger depuis longtemps, évaluez votre obligation de résidence <strong>avant de partir ou avant de rentrer</strong>. Votre statut de RP pourrait être en jeu.</p>
+        <div style="margin-top:16px;padding:12px;background:#fffbeb;border-radius:8px;font-size:13px;color:#92400e;font-weight:500;">→ Consultez un CRIC avant toute décision</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3 — FORMULAIRE IMM 5444 -->
+<section class="section section-navy">
+  <div class="section-inner">
+    <div class="section-label">Le formulaire officiel</div>
+    <h2 class="section-title">Le formulaire IMM 5444 — Étape par étape</h2>
+    <p class="section-subtitle">La demande de renouvellement de carte RP se fait à l'aide du formulaire IMM 5444, soumis en ligne via le portail IRCC.</p>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <h4>Formulaire IMM 5444</h4>
+        <p>Remplir la demande de carte de résident permanent. Disponible en ligne sur le site officiel d'IRCC. Chaque section doit être complète et exacte.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <h4>Photos & Biométrie</h4>
+        <p>2 photos conformes au format passeport canadien. La biométrie peut déjà être enregistrée dans le système IRCC si vous en avez fourni dans les 10 dernières années.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <h4>Frais gouvernementaux</h4>
+        <p>Frais de <strong style="color:var(--gold-300);">50 $ CAD</strong> à payer à IRCC pour le renouvellement. En cas de perte ou vol : 50 $ également (formulaire IMM 5454 en plus).</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <h4>Délais de traitement</h4>
+        <p>Délai standard : <strong style="color:var(--gold-300);">~104 jours</strong>. Délai urgent disponible si vous voyagez dans <strong style="color:var(--gold-300);">moins de 45 jours</strong> — joignez une preuve de voyage.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:36px;background:rgba(242,170,16,.08);border:1px solid rgba(242,170,16,.2);border-radius:14px;padding:24px 28px;">
+      <h3 style="font-size:17px;font-weight:700;color:var(--gold-300);margin-bottom:10px;">🚨 Traitement urgent (Urgent Processing)</h3>
+      <p style="font-size:14px;color:rgba(180,200,230,.8);line-height:1.65;">Si vous devez voyager dans moins de 45 jours, vous pouvez demander un traitement urgent de votre demande de carte RP. Vous devrez fournir une preuve de voyage (billet d'avion, réservation hôtel, lettre d'employeur, etc.). Cette option n'est pas garantie mais est généralement accordée avec des preuves solides. Notre cabinet peut vous aider à préparer ce dossier prioritaire.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4 — DOCUMENTS -->
+<section class="section section-white">
+  <div class="section-inner">
+    <div class="section-label">Liste complète</div>
+    <h2 class="section-title">Documents à préparer pour votre demande</h2>
+    <p class="section-subtitle">Un dossier incomplet peut entraîner des délais supplémentaires ou un retour de votre demande. Voici la liste exhaustive.</p>
+    <ul class="checklist">
+      <li><div class="check-icon"></div><span><strong>Formulaire IMM 5444</strong> — Demande de carte de résident permanent, dûment rempli et signé</span></li>
+      <li><div class="check-icon"></div><span><strong>2 photos format passeport</strong> conformes aux spécifications canadiennes (fond blanc, dimensions précises)</span></li>
+      <li><div class="check-icon"></div><span><strong>Ancienne carte RP</strong> (si vous en avez une) — ou formulaire IMM 5454 en cas de perte ou de vol</span></li>
+      <li><div class="check-icon"></div><span><strong>Passeport(s) des 5 dernières années</strong> — tous les passeports utilisés pendant la période couverte par la demande</span></li>
+      <li><div class="check-icon"></div><span><strong>Preuves de résidence au Canada</strong> sur les 5 dernières années : factures de services publics, baux de location, relevés bancaires, déclarations de revenus (T1 ou avis de cotisation), relevés d'emploi</span></li>
+      <li><div class="check-icon"></div><span><strong>Calendrier détaillé des voyages à l'étranger</strong> — dates d'entrée et de sortie du Canada pour les 5 dernières années</span></li>
+      <li><div class="check-icon"></div><span><strong>Frais de 50 $ CAD</strong> payés à IRCC (paiement en ligne via le portail)</span></li>
+      <li><div class="check-icon"></div><span><strong>Si applicable : lettres d'employeur canadien</strong> attestant les missions à l'étranger pour le compte de l'entreprise, avec dates et pays de mission</span></li>
+      <li><div class="check-icon"></div><span><strong>Si applicable : preuve de lien avec un citoyen canadien</strong> (acte de mariage, document de citoyenneté du conjoint) si vous invoquez les jours d'accompagnement</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- SECTION 5 — CALCUL OBLIGATION -->
+<section class="section section-slate">
+  <div class="section-inner">
+    <div class="section-label">Calcul de votre situation</div>
+    <h2 class="section-title">Obligation de résidence — Comment calculer vos jours</h2>
+    <p class="section-subtitle">Avant de déposer votre demande, il est essentiel de calculer si vous respectez l'obligation de résidence. Voici comment faire.</p>
+
+    <div class="calc-box">
+      <h3>Méthode de calcul</h3>
+      <p style="font-size:14px;color:var(--slate-600);line-height:1.7;margin-bottom:16px;">Prenez les 5 dernières années complètes à partir de la date de votre demande. Comptez chaque jour où vous étiez physiquement au Canada ou dans une situation qui compte (voir section 1). Additionnez. Si le total est ≥ 730 jours, vous êtes conforme.</p>
+
+      <div class="calc-example">
+        <strong>Exemple concret :</strong><br>
+        M. Dupont est RP depuis le 15 mars 2019. Il demande le renouvellement le 15 mars 2024.<br>
+        Période de référence : 15 mars 2019 → 15 mars 2024 (1826 jours total)<br><br>
+        — Jours au Canada : 1 300 jours<br>
+        — Voyage vacances à Paris : 45 jours (ne compte pas)<br>
+        — Mission professionnelle au Mexique pour son employeur canadien : 120 jours (compte)<br>
+        — Vacances en Italie : 30 jours (ne compte pas)<br>
+        — Visite parentale au Maroc : 55 jours (ne compte pas)<br><br>
+        <strong>Total comptabilisé : 1 300 + 120 = 1 420 jours ✅ (≥ 730)</strong>
+      </div>
+
+      <div class="calc-warning">
+        <strong>⚠️ Si votre total est inférieur à 730 jours :</strong><br>
+        Cela ne signifie pas automatiquement que vous perdez votre statut de résident permanent. Mais le renouvellement de votre carte sera plus complexe — l'agent d'IRCC examinera votre dossier attentivement et pourra vous convoquer à une entrevue. Dans ce cas, <strong>consultez un CRIC avant de déposer</strong> pour évaluer votre situation et préparer votre dossier de la manière la plus solide possible.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- URGENCY CTA -->
+<section class="section section-red" style="padding:64px 24px;">
+  <div class="section-inner" style="text-align:center;">
+    <div style="display:inline-block;background:rgba(220,38,38,.3);border:1px solid rgba(239,68,68,.4);color:#fca5a5;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 16px;border-radius:999px;margin-bottom:20px;">⏰ DÉLAI CRITIQUE</div>
+    <h2 class="section-title" style="color:#fff;font-size:clamp(22px,3.5vw,36px);max-width:700px;margin:0 auto 16px;">Votre carte expire dans moins de 3&nbsp;mois&nbsp;?</h2>
+    <p style="font-size:17px;color:rgba(252,165,165,.9);margin-bottom:24px;max-width:560px;margin-left:auto;margin-right:auto;">Contactez-nous <strong style="color:#fff;">MAINTENANT</strong> — traitement prioritaire disponible. Chaque semaine d'attente réduit vos options.</p>
+    <div class="phone-big">📞 514 558 1541</div>
+    <div class="btn-row">
+      <a href="tel:5145581541" class="btn-primary btn-red">Appeler maintenant</a>
+      <a href="https://wa.me/15145581541" class="btn-primary btn-wa" target="_blank">💬 WhatsApp</a>
+      <a href="mailto:info@pro-immigration.ca" class="btn-primary" style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);">✉️ Écrire</a>
+    </div>
+  </div>
+</section>
+
+<!-- GOLD CTA -->
+<section class="gold-cta">
+  <h2>Consultation — Renouvellement Carte RP</h2>
+  <p>Dossier complet · Vérification des 730 jours · Soumission et suivi IRCC</p>
+  <a href="index.html#tarifs" class="btn-white">Réserver ma consultation →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:6px;">
+        <div style="width:38px;height:38px;border-radius:10px;background:var(--navy-700);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px;">
+          <img src="assets/images/logo.png" alt="" style="width:100%;height:100%;object-fit:contain;" onerror="this.style.display='none';this.parentElement.innerHTML='🍁';">
+        </div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:white;">Pro Immigration</div><div style="font-size:9px;color:var(--gold-400);letter-spacing:.16em;text-transform:uppercase;font-weight:700;">Montréal · Canada</div></div>
+      </div>
+      <p>Cabinet réglementé CICC. Mohamed Rachid Trissia, CRIC, 12+ ans d'expérience.</p>
+      <ul class="footer-contact-list">
+        <li><span>📍</span><span>Montréal, Québec, Canada</span></li>
+        <li><span>✉️</span><span>info@pro-immigration.ca</span></li>
+        <li><span>📞</span><span>514 558 1541</span></li>
+      </ul>
+    </div>
+    <div class="footer-col"><h5>Services</h5>
+      <a href="permis-etudes.html">Permis d'études</a>
+      <a href="permis-travail.html">Permis de travail</a>
+      <a href="visa-visiteur.html">Visa visiteur / Super Visa</a>
+      <a href="entree-express.html">Entrée Express</a>
+      <a href="parrainage.html">Parrainage familial</a>
+      <a href="citoyennete.html">Citoyenneté</a>
+      <a href="carte-rp.html">Carte RP</a>
+      <a href="retablissement-statut.html">Rétablissement</a>
+      <a href="recours-refus.html">Recours refus</a>
+    </div>
+    <div class="footer-col"><h5>Cabinet</h5><a href="index.html#cabinet">À propos</a><a href="index.html#tarifs">Tarifs</a><a href="index.html#faq">FAQ</a></div>
+    <div class="footer-col"><h5>Contact</h5>
+      <a href="index.html#evaluation">Évaluer mon profil</a>
+      <a href="index.html#contact">Nous écrire</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="en.html">English</a>
+      <div style="margin-top:20px;display:inline-flex;align-items:center;gap:8px;background:rgba(200,150,12,.12);border:1px solid rgba(200,150,12,.2);color:var(--gold-300);font-size:11px;font-weight:700;padding:6px 14px;border-radius:999px;">🍁 CRIC · CICC</div>
+      <div style="margin-top:16px;display:flex;gap:10px;">
+        <a href="https://www.facebook.com/proimmigration" target="_blank" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:rgba(180,200,230,.6);font-size:15px;text-decoration:none;">f</a>
+        <a href="https://www.instagram.com/proimmigration" target="_blank" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:rgba(180,200,230,.6);font-size:15px;text-decoration:none;">◉</a>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.06);padding:22px 28px;max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <p style="font-size:11px;color:rgba(180,200,230,.3);">© 2026 Pro Immigration · Montréal, Québec</p>
+    <p style="font-size:11px;color:rgba(180,200,230,.3);">Mohamed Rachid Trissia · CRIC · cicc.ca</p>
+  </div>
+</footer>
+
+<!-- STICKY BOTTOM BAR -->
+<div style="position:fixed;bottom:0;left:0;right:0;z-index:100;background:var(--navy-900);border-top:1px solid rgba(255,255,255,.1);padding:12px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+  <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap;">
+    <span style="color:rgba(180,200,230,.7);font-size:13px;">📞 514 558 1541</span>
+    <span style="color:rgba(180,200,230,.7);font-size:13px;">✉️ info@pro-immigration.ca</span>
+  </div>
+  <a href="index.html#tarifs" style="background:linear-gradient(135deg,var(--gold-600),var(--gold-400));color:white;padding:10px 22px;border-radius:10px;font-size:13px;font-weight:600;text-decoration:none;">Réserver une consultation →</a>
+</div>
+
+<script>
+window.addEventListener('scroll', () => {
+  document.getElementById('header').classList.toggle('scrolled', scrollY > 30);
+});
+</script>
+</body>
+</html>

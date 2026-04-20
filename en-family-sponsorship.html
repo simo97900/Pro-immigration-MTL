@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Sponsorship Canada — Pro Immigration Montréal</title>
+  <meta name="description" content="Reunite your family in Canada. Sponsor your spouse, children, parents and grandparents. CICC-regulated firm in Montreal — Mohamed Rachid Trissia, RCIC.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-950:#030D1F; --navy-900:#0B1E3D; --navy-800:#112B54; --navy-700:#1a3a6b;
+      --navy-600:#2352A0; --navy-500:#2E6BC9; --navy-300:#7EB3F0; --navy-200:#B8D4F8;
+      --navy-100:#DDEEFF; --navy-50:#F0F7FF;
+      --gold-700:#92680A; --gold-600:#B8860B; --gold-500:#C8960C; --gold-400:#E2AA10;
+      --gold-300:#F0C040; --gold-100:#FDF3D7; --gold-50:#FFFDF0;
+      --slate-900:#0F172A; --slate-700:#334155; --slate-600:#475569; --slate-500:#64748B;
+      --slate-400:#94A3B8; --slate-200:#E2E8F0; --slate-100:#F1F5F9; --slate-50:#F8FAFC;
+      --red-600:#DC2626; --red-50:#FEF2F2; --green-600:#16A34A;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--slate-700);
+      background: #fff;
+      padding-bottom: 70px;
+    }
+
+    /* ── HEADER ── */
+    #header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      background: transparent;
+      transition: background .3s, box-shadow .3s;
+    }
+    #header.scrolled {
+      background: rgba(3,13,31,.97);
+      box-shadow: 0 2px 24px rgba(0,0,0,.35);
+      backdrop-filter: blur(12px);
+    }
+    .nav-wrap {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 28px; gap: 24px;
+    }
+    .logo { display:flex; align-items:center; gap:12px; text-decoration:none; }
+    .logo-icon {
+      width:40px; height:40px; border-radius:10px;
+      background: var(--navy-700); display:flex; align-items:center; justify-content:center;
+      overflow:hidden; padding:4px; font-size:22px;
+    }
+    .logo-icon img { width:100%; height:100%; object-fit:contain; }
+    .logo-main { font-family:'Playfair Display',serif; font-size:17px; font-weight:700; color:#fff; }
+    .logo-sub { font-size:9px; color:var(--gold-400); letter-spacing:.16em; text-transform:uppercase; font-weight:700; }
+    .nav-links { display:flex; align-items:center; gap:4px; }
+    .nav-links a {
+      color:rgba(255,255,255,.8); text-decoration:none; font-size:13.5px; font-weight:500;
+      padding:7px 13px; border-radius:8px; transition:all .2s;
+    }
+    .nav-links a:hover { color:#fff; background:rgba(255,255,255,.08); }
+
+    /* ── NAV DROPDOWN ── */
+    .nav-dropdown { position:relative; }
+    .nav-dropdown-trigger {
+      color:rgba(255,255,255,.8); text-decoration:none; font-size:13.5px; font-weight:500;
+      padding:7px 13px; border-radius:8px; transition:all .2s; cursor:pointer;
+      display:flex; align-items:center; gap:4px;
+    }
+    .nav-dropdown-trigger::after { content:'▾'; font-size:10px; }
+    .nav-dropdown:hover .nav-dropdown-trigger { color:#fff; background:rgba(255,255,255,.08); }
+    .nav-dropdown-menu {
+      display:none; position:absolute; top:calc(100% + 8px); left:0;
+      background:var(--navy-900); border:1px solid rgba(255,255,255,.1);
+      border-radius:12px; padding:8px; min-width:240px; z-index:300;
+      box-shadow:0 16px 48px rgba(0,0,0,.4);
+    }
+    .nav-dropdown:hover .nav-dropdown-menu { display:block; }
+    .nav-dropdown-menu a {
+      display:block; color:rgba(255,255,255,.75); text-decoration:none;
+      font-size:13px; font-weight:500; padding:8px 12px; border-radius:8px;
+      transition:all .2s; white-space:nowrap;
+    }
+    .nav-dropdown-menu a:hover { color:#fff; background:rgba(255,255,255,.08); }
+    .nav-dropdown-sep {
+      display:block; font-size:10px; font-weight:700; letter-spacing:.12em;
+      text-transform:uppercase; color:var(--gold-400); padding:8px 12px 4px;
+    }
+    .nav-dropdown-divider { border-top:1px solid rgba(255,255,255,.08); margin:6px 0; }
+
+    .nav-right { display:flex; align-items:center; gap:10px; }
+    .lang-toggle {
+      color:rgba(255,255,255,.6); text-decoration:none; font-size:12px; font-weight:600;
+      padding:6px 12px; border:1px solid rgba(255,255,255,.2); border-radius:8px;
+      transition:all .2s;
+    }
+    .lang-toggle:hover { color:#fff; border-color:rgba(255,255,255,.5); }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--gold-600), var(--gold-400));
+      color:#fff; text-decoration:none; font-size:13px; font-weight:600;
+      padding:9px 18px; border-radius:10px; transition:opacity .2s;
+    }
+    .nav-cta:hover { opacity:.88; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 60vh;
+      background: linear-gradient(160deg, var(--navy-950) 0%, var(--navy-800) 60%, #1a3860 100%);
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 120px 28px 80px;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content:''; position:absolute; inset:0;
+      background: radial-gradient(ellipse 70% 60% at 50% 30%, rgba(46,107,201,.18) 0%, transparent 70%);
+    }
+    .hero-content { position:relative; z-index:1; max-width:760px; }
+    .breadcrumb {
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:12px; color:rgba(180,200,230,.55); margin-bottom:24px;
+      font-family:'Space Grotesk',sans-serif; font-weight:500;
+    }
+    .breadcrumb a { color:rgba(180,200,230,.55); text-decoration:none; }
+    .breadcrumb a:hover { color:var(--gold-300); }
+    .breadcrumb span { color:rgba(180,200,230,.3); }
+    .hero h1 {
+      font-family:'Playfair Display',serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight:700; color:#fff; line-height:1.15; margin-bottom:20px;
+    }
+    .hero-subtitle {
+      font-size:1.08rem; color:rgba(200,220,255,.75); line-height:1.65;
+      margin-bottom:28px; max-width:580px; margin-left:auto; margin-right:auto;
+    }
+    .hero-badge {
+      display:inline-flex; align-items:center; gap:8px;
+      background:rgba(200,150,12,.12); border:1px solid rgba(200,150,12,.28);
+      color:var(--gold-300); font-size:12px; font-weight:700;
+      padding:8px 18px; border-radius:999px; letter-spacing:.05em;
+      font-family:'Space Grotesk',sans-serif;
+    }
+
+    /* ── SECTIONS ── */
+    .section { padding: 80px 28px; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-white { background: #fff; }
+    .section-slate { background: var(--slate-50); }
+    .section-navy { background: var(--navy-950); }
+
+    .section-label {
+      font-family:'Space Grotesk',sans-serif; font-size:11px; font-weight:700;
+      letter-spacing:.18em; text-transform:uppercase; color:var(--gold-500);
+      margin-bottom:12px;
+    }
+    .section-title {
+      font-family:'Playfair Display',serif;
+      font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+      font-weight:700; color:var(--navy-900); margin-bottom:16px; line-height:1.25;
+    }
+    .section-title.light { color:#fff; }
+    .section-lead {
+      font-size:1rem; color:var(--slate-600); line-height:1.7;
+      max-width:680px; margin-bottom:48px;
+    }
+    .section-lead.light { color:rgba(200,220,255,.7); }
+
+    /* ── OVERVIEW 2-COL ── */
+    .overview-grid {
+      display:grid; grid-template-columns:1fr 380px; gap:48px; align-items:start;
+    }
+    .overview-text h3 {
+      font-family:'Playfair Display',serif; font-size:1.25rem; font-weight:700;
+      color:var(--navy-800); margin:0 0 10px;
+    }
+    .overview-text p { font-size:.95rem; color:var(--slate-600); line-height:1.7; margin-bottom:20px; }
+    .cat-block {
+      background:var(--slate-50); border:1px solid var(--slate-200);
+      border-radius:14px; padding:22px 24px; margin-bottom:18px;
+    }
+    .cat-block h4 {
+      font-family:'Space Grotesk',sans-serif; font-size:13px; font-weight:700;
+      color:var(--navy-600); text-transform:uppercase; letter-spacing:.08em;
+      margin-bottom:8px; display:flex; align-items:center; gap:8px;
+    }
+    .cat-tag {
+      background:var(--navy-100); color:var(--navy-700); font-size:10px;
+      padding:2px 8px; border-radius:999px; font-weight:700; letter-spacing:.04em;
+    }
+    .cat-block p { font-size:.9rem; color:var(--slate-600); line-height:1.6; }
+
+    .dark-card {
+      background: var(--navy-900); border:1px solid rgba(255,255,255,.08);
+      border-radius:18px; padding:32px 28px;
+    }
+    .dark-card h3 {
+      font-family:'Playfair Display',serif; font-size:1.15rem; color:#fff;
+      margin-bottom:20px; font-weight:700;
+    }
+    .check-list { list-style:none; display:flex; flex-direction:column; gap:12px; }
+    .check-list li {
+      display:flex; align-items:flex-start; gap:12px;
+      font-size:.9rem; color:rgba(200,220,255,.8); line-height:1.55;
+    }
+    .check-list li::before {
+      content:'✓'; color:var(--gold-400); font-weight:700; font-size:15px;
+      flex-shrink:0; margin-top:1px;
+    }
+
+    /* ── WHO CARDS ── */
+    .cards-grid {
+      display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:22px;
+    }
+    .card {
+      background:#fff; border:1px solid var(--slate-200);
+      border-radius:16px; padding:28px 24px;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .card:hover { transform:translateY(-4px); box-shadow:0 12px 36px rgba(0,0,0,.1); }
+    .card-icon {
+      width:48px; height:48px; border-radius:12px;
+      background:var(--navy-50); border:1px solid var(--navy-100);
+      display:flex; align-items:center; justify-content:center;
+      font-size:22px; margin-bottom:16px;
+    }
+    .card h3 {
+      font-family:'Space Grotesk',sans-serif; font-size:1rem; font-weight:700;
+      color:var(--navy-800); margin-bottom:10px;
+    }
+    .card p { font-size:.87rem; color:var(--slate-600); line-height:1.65; }
+    .card-badge {
+      display:inline-block; margin-top:12px;
+      background:var(--gold-100); color:var(--gold-700);
+      font-size:10px; font-weight:700; padding:3px 10px;
+      border-radius:999px; letter-spacing:.04em;
+    }
+    .card-badge.red { background:var(--red-50); color:var(--red-600); }
+
+    /* ── CONDITIONS NAVY SECTION ── */
+    .conditions-grid {
+      display:grid; grid-template-columns:1fr 1fr; gap:32px; margin-bottom:36px;
+    }
+    .cond-item {
+      display:flex; align-items:flex-start; gap:14px;
+      background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.07);
+      border-radius:12px; padding:20px;
+    }
+    .cond-icon {
+      width:36px; height:36px; border-radius:10px;
+      background:rgba(46,107,201,.2); display:flex; align-items:center;
+      justify-content:center; font-size:16px; flex-shrink:0;
+    }
+    .cond-item h4 {
+      font-family:'Space Grotesk',sans-serif; font-size:.85rem; font-weight:700;
+      color:#fff; margin-bottom:5px;
+    }
+    .cond-item p { font-size:.83rem; color:rgba(180,200,230,.65); line-height:1.55; }
+    .warning-box {
+      background:rgba(220,38,38,.1); border:1px solid rgba(220,38,38,.25);
+      border-radius:14px; padding:20px 24px;
+      display:flex; align-items:flex-start; gap:14px;
+    }
+    .warning-box p { font-size:.92rem; color:rgba(255,180,180,.85); line-height:1.6; }
+
+    /* ── DOCS COLUMNS ── */
+    .docs-grid { display:grid; grid-template-columns:1fr 1fr; gap:36px; }
+    .doc-col h3 {
+      font-family:'Space Grotesk',sans-serif; font-size:.95rem; font-weight:700;
+      color:var(--navy-800); margin-bottom:16px;
+      padding-bottom:10px; border-bottom:2px solid var(--navy-100);
+    }
+    .doc-list { list-style:none; display:flex; flex-direction:column; gap:10px; }
+    .doc-list li {
+      display:flex; align-items:flex-start; gap:10px;
+      font-size:.88rem; color:var(--slate-600); line-height:1.55;
+    }
+    .doc-list li::before {
+      content:'›'; color:var(--navy-500); font-weight:700; font-size:16px;
+      flex-shrink:0; margin-top:-1px;
+    }
+
+    /* ── DELAYS TABLE ── */
+    .delays-table {
+      width:100%; border-collapse:collapse; border-radius:14px; overflow:hidden;
+      box-shadow:0 2px 16px rgba(0,0,0,.07);
+    }
+    .delays-table thead tr { background:var(--navy-800); }
+    .delays-table thead th {
+      padding:14px 20px; text-align:left;
+      font-family:'Space Grotesk',sans-serif; font-size:12px; font-weight:700;
+      color:rgba(200,220,255,.8); letter-spacing:.06em; text-transform:uppercase;
+    }
+    .delays-table tbody tr { background:#fff; border-bottom:1px solid var(--slate-200); }
+    .delays-table tbody tr:last-child { border-bottom:none; }
+    .delays-table tbody tr:hover { background:var(--navy-50); }
+    .delays-table tbody td {
+      padding:16px 20px; font-size:.92rem; color:var(--slate-700);
+    }
+    .delays-table .delay-val {
+      font-family:'Space Grotesk',sans-serif; font-weight:700;
+      color:var(--navy-600);
+    }
+    .note-box {
+      margin-top:20px; background:var(--gold-50);
+      border:1px solid rgba(200,150,12,.2); border-radius:12px; padding:16px 20px;
+      font-size:.88rem; color:var(--gold-700); line-height:1.6;
+    }
+
+    /* ── CTA SECTION ── */
+    .cta-section {
+      background: linear-gradient(135deg, var(--gold-700) 0%, var(--gold-500) 50%, var(--gold-400) 100%);
+      padding:72px 28px; text-align:center;
+    }
+    .cta-section h2 {
+      font-family:'Playfair Display',serif; font-size:clamp(1.8rem,4vw,2.8rem);
+      font-weight:700; color:#fff; margin-bottom:16px;
+    }
+    .cta-section p { font-size:1rem; color:rgba(255,255,255,.85); margin-bottom:36px; line-height:1.65; }
+    .cta-btns { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+    .btn-white {
+      background:#fff; color:var(--gold-700); font-weight:700; font-size:15px;
+      padding:14px 30px; border-radius:12px; text-decoration:none;
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn-white:hover { transform:translateY(-2px); box-shadow:0 8px 24px rgba(0,0,0,.15); }
+    .btn-outline-white {
+      background:transparent; color:#fff; font-weight:600; font-size:15px;
+      padding:14px 30px; border-radius:12px; text-decoration:none;
+      border:2px solid rgba(255,255,255,.55);
+      transition: border-color .2s, background .2s;
+    }
+    .btn-outline-white:hover { border-color:#fff; background:rgba(255,255,255,.1); }
+
+    /* ── FOOTER ── */
+    footer { background:var(--navy-950); color:rgba(180,200,230,.55); font-size:.85rem; }
+    .footer-main {
+      max-width:1200px; margin:0 auto;
+      display:grid; grid-template-columns:2fr 1.2fr 1fr 1.2fr;
+      gap:40px; padding:60px 28px 40px;
+    }
+    .footer-brand p { font-size:.82rem; color:rgba(180,200,230,.45); line-height:1.65; margin-bottom:18px; }
+    .footer-contact-list { list-style:none; display:flex; flex-direction:column; gap:8px; }
+    .footer-contact-list li { display:flex; align-items:flex-start; gap:8px; font-size:.8rem; color:rgba(180,200,230,.5); }
+    .footer-col h5 {
+      font-family:'Space Grotesk',sans-serif; font-size:10px; font-weight:700;
+      letter-spacing:.18em; text-transform:uppercase; color:rgba(180,200,230,.35);
+      margin-bottom:16px;
+    }
+    .footer-col a {
+      display:block; color:rgba(180,200,230,.55); text-decoration:none;
+      font-size:.82rem; margin-bottom:9px; transition:color .2s;
+    }
+    .footer-col a:hover { color:var(--gold-300); }
+
+    /* ── RESPONSIVE ── */
+    @media(max-width:900px) {
+      .overview-grid { grid-template-columns:1fr; }
+      .conditions-grid { grid-template-columns:1fr; }
+      .docs-grid { grid-template-columns:1fr; }
+      .footer-main { grid-template-columns:1fr 1fr; }
+    }
+    @media(max-width:640px) {
+      .nav-links { display:none; }
+      .cards-grid { grid-template-columns:1fr 1fr; }
+      .footer-main { grid-template-columns:1fr; }
+    }
+    @media(max-width:420px) {
+      .cards-grid { grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<header id="header">
+  <div class="nav-wrap">
+    <a href="en.html" class="logo">
+      <div class="logo-icon"><img src="assets/images/logo.png" alt="Pro Immigration" onerror="this.style.display='none';this.parentElement.innerHTML='🍁';"></div>
+      <div><div class="logo-main">Pro Immigration</div><div class="logo-sub">Montréal · Canada</div></div>
+    </a>
+    <nav class="nav-links">
+      <div class="nav-dropdown">
+        <a href="en.html#services" class="nav-dropdown-trigger">Services</a>
+        <div class="nav-dropdown-menu">
+          <span class="nav-dropdown-sep">Temporary</span>
+          <a href="en-study-permit.html">🎓 Study Permit</a>
+          <a href="en-work-permit.html">💼 Work Permit (PGWP)</a>
+          <a href="en-visitor-visa.html">✈️ Visitor Visa / Super Visa</a>
+          <a href="en-status-restoration.html">⏰ Status Restoration</a>
+          <div class="nav-dropdown-divider"></div>
+          <span class="nav-dropdown-sep">Permanent</span>
+          <a href="en-express-entry.html">⚡ Express Entry (federal)</a>
+          <a href="en-quebec-programs.html">⚜️ Quebec Programs (Arrima/PEQ)</a>
+          <a href="en-family-sponsorship.html">🏠 Family Sponsorship</a>
+          <a href="en-permanent-residence.html">🍁 Permanent Residence</a>
+          <a href="en-citizenship.html">🏛️ Canadian Citizenship</a>
+          <a href="en-pr-card.html">🪪 PR Card Renewal</a>
+          <div class="nav-dropdown-divider"></div>
+          <span class="nav-dropdown-sep">Refusals</span>
+          <a href="en-refusal-appeals.html">🔄 Refusal Appeals</a>
+        </div>
+      </div>
+      <a href="en.html#processus">Process</a>
+      <a href="en.html#cabinet">About</a>
+      <a href="en.html#tarifs">Fees</a>
+      <a href="en-news.html">News</a>
+      <a href="en.html#contact">Contact</a>
+    </nav>
+    <div class="nav-right">
+      <a href="parrainage.html" class="lang-toggle">FR</a>
+      <a href="en.html#evaluation" class="nav-cta">Assess My Profile</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="breadcrumb">
+      <a href="en.html">Home</a>
+      <span>›</span>
+      <a href="en.html#services">Services</a>
+      <span>›</span>
+      Family Sponsorship
+    </div>
+    <h1>Family Sponsorship</h1>
+    <p class="hero-subtitle">Reunite your family in Canada — spouse, children, parents, grandparents. Rigorous support to maximize your application's chances of approval.</p>
+    <div class="hero-badge">❤️ Spouse · Parents · Children</div>
+  </div>
+</section>
+
+<!-- SECTION 1 — OVERVIEW -->
+<section class="section section-white">
+  <div class="section-inner">
+    <div class="section-label">Overview</div>
+    <h2 class="section-title">Family Sponsorship in Canada</h2>
+    <p class="section-lead">Under Section 13 of the Immigration and Refugee Protection Act (IRPA), Canadian citizens and permanent residents can sponsor certain family members to obtain permanent residence. There are two main processing categories depending on the sponsor's situation.</p>
+
+    <div class="overview-grid">
+      <div class="overview-text">
+        <div class="cat-block">
+          <h4><span>🇨🇦</span> Category A — Inside Canada <span class="cat-tag">Inland</span></h4>
+          <p>For sponsors living in Canada who wish to sponsor their spouse, common-law partner, or dependent child already present in Canada. The application is processed entirely online through the IRCC portal. The beneficiary may apply for an open work permit while the application is being processed.</p>
+        </div>
+        <div class="cat-block">
+          <h4><span>🌍</span> Category B — Outside Canada <span class="cat-tag">Outland</span></h4>
+          <p>Applies to all eligible family members, including spouses abroad, parents, grandparents, and dependent children. The beneficiary continues to live outside Canada during processing. This pathway is also open to sponsors temporarily residing abroad who wish to return to Canada with their family.</p>
+        </div>
+        <p style="font-size:.88rem;color:var(--slate-500);line-height:1.65;">
+          Each pathway has its own documentary requirements, processing times, and government fees. Choosing the most appropriate category for your situation is a strategic decision we make together during the initial consultation.
+        </p>
+      </div>
+
+      <div class="dark-card">
+        <h3>What We Handle For You</h3>
+        <ul class="check-list">
+          <li>Complete eligibility analysis for both sponsor and beneficiary</li>
+          <li>Building proof of genuine relationship (marriage, common-law, parentage)</li>
+          <li>Verification of financial requirements and minimum income (if applicable)</li>
+          <li>Preparation of forms IMM 1344, IMM 0008 and all related forms</li>
+          <li>Certified translation and legalization of foreign official documents</li>
+          <li>Coordination of medical examinations and criminal background checks</li>
+          <li>Secure electronic submission and follow-up until final decision</li>
+          <li>Assistance in case of requests for additional documents (procedural fairness)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 2 — WHO CAN BE SPONSORED -->
+<section class="section section-slate">
+  <div class="section-inner">
+    <div class="section-label">Eligible Beneficiaries</div>
+    <h2 class="section-title">Who Can Be Sponsored?</h2>
+    <p class="section-lead">Canadian law precisely defines eligible family members for sponsorship. Here are the four main categories.</p>
+
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">💍</div>
+        <h3>Spouse or Partner</h3>
+        <p>Legally married spouse, common-law partner (cohabiting for at least 12 months), or conjugal partner (a serious relationship of at least 12 months without possible cohabitation). The relationship must be genuine and not entered into for immigration purposes.</p>
+        <span class="card-badge">Most Common Pathway</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">👶</div>
+        <h3>Dependent Children</h3>
+        <p>A child under 22 years of age who is single, or a child 22 years or older who is unable to financially support themselves due to a physical or mental condition. Includes biological, adopted, and step-children depending on circumstances.</p>
+        <span class="card-badge">Priority Processing Available</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">👴</div>
+        <h3>Parents and Grandparents</h3>
+        <p>Accessible through the Parents and Grandparents Program (PGP). The number of spots is limited each year — the program opens once a year and spots fill up quickly. A strong application strategy is essential.</p>
+        <span class="card-badge red">⚠️ Limited Annual Opening</span>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">👨‍👩‍👧</div>
+        <h3>Other Members (Exceptional Cases)</h3>
+        <p>In particular circumstances, a Canadian citizen may sponsor another close relative (nephew, niece, brother, sister) if they have no other immediate family member in Canada or abroad. These cases are rare and complex.</p>
+        <span class="card-badge">Case-by-Case Analysis</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 3 — SPONSOR CONDITIONS -->
+<section class="section section-navy">
+  <div class="section-inner">
+    <div class="section-label" style="color:var(--gold-400);">Eligibility Conditions</div>
+    <h2 class="section-title light">Conditions the Sponsor Must Meet</h2>
+    <p class="section-lead light">To sponsor a family member, the sponsor must satisfy all of the following criteria. A thorough verification of each condition is conducted during the initial consultation.</p>
+
+    <div class="conditions-grid">
+      <div class="cond-item">
+        <div class="cond-icon">🇨🇦</div>
+        <div>
+          <h4>Canadian Status</h4>
+          <p>Be a Canadian citizen or permanent resident of Canada. Citizens living abroad may sponsor their spouse or child, but must commit to returning to Canada with the beneficiary.</p>
+        </div>
+      </div>
+      <div class="cond-item">
+        <div class="cond-icon">🎂</div>
+        <div>
+          <h4>Minimum Age</h4>
+          <p>Be at least 18 years old at the time of application submission. There is no maximum age for being a sponsor.</p>
+        </div>
+      </div>
+      <div class="cond-item">
+        <div class="cond-icon">🏠</div>
+        <div>
+          <h4>Residence in Canada</h4>
+          <p>Permanent residents must live in Canada. Citizens may temporarily reside abroad provided they prove their intention to return with the beneficiary.</p>
+        </div>
+      </div>
+      <div class="cond-item">
+        <div class="cond-icon">💰</div>
+        <div>
+          <h4>Income Threshold</h4>
+          <p>Required for parents and grandparents sponsorship: the sponsor must demonstrate income above the Minimum Necessary Income (MNI) calculated according to family size, for the last 3 tax years.</p>
+        </div>
+      </div>
+      <div class="cond-item">
+        <div class="cond-icon">📋</div>
+        <div>
+          <h4>No Sponsorship Default</h4>
+          <p>Must not have a prior sponsorship undertaking in default (non-repayment of social assistance received by a previously sponsored beneficiary).</p>
+        </div>
+      </div>
+      <div class="cond-item">
+        <div class="cond-icon">⚖️</div>
+        <div>
+          <h4>No Criminal Conviction</h4>
+          <p>Must not have been convicted of a violent or sexual offence against a family member. Certain convictions may lead to automatic refusal of the sponsorship application.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="warning-box">
+      <span style="font-size:22px;flex-shrink:0;">⚠️</span>
+      <p><strong style="color:rgba(255,180,180,1);">Warning:</strong> A refused sponsorship can bar any new sponsorship application for 2 years. A poorly prepared or incomplete application represents a significant risk. Entrust your file to a CICC-regulated consultant to maximize your chances on the first attempt.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 4 — REQUIRED DOCUMENTS -->
+<section class="section section-white">
+  <div class="section-inner">
+    <div class="section-label">Document Checklist</div>
+    <h2 class="section-title">Required Documents</h2>
+    <p class="section-lead">The complete list varies by sponsorship category. Here are the documents generally required for both the sponsor and the beneficiary.</p>
+
+    <div class="docs-grid">
+      <div class="doc-col">
+        <h3>📁 Sponsor's Documents</h3>
+        <ul class="doc-list">
+          <li>Valid Canadian passport or proof of citizenship (birth certificate, naturalization certificate)</li>
+          <li>Proof of permanent residence if applicable (PR card or confirmation of PR)</li>
+          <li>CRA Notices of Assessment for the last 3 years (mandatory for parent/grandparent sponsorship)</li>
+          <li>Proof of income: T4s, pay stubs, employer letter, self-employment declarations</li>
+          <li>Proof of residence in Canada (utility bills, lease, Canadian bank statement)</li>
+          <li>Form IMM 1344 — Sponsorship Application completed and signed</li>
+          <li>Sworn declaration of sponsorship undertaking</li>
+          <li>Recent passport-sized photos meeting IRCC standards</li>
+          <li>Proof of any name change (if applicable)</li>
+        </ul>
+      </div>
+      <div class="doc-col">
+        <h3>📁 Beneficiary's Documents</h3>
+        <ul class="doc-list">
+          <li>Valid passport (all pages) and any passport expired within 10 years</li>
+          <li>Recent passport-sized photos meeting IRCC standards</li>
+          <li>Form IMM 0008 — Application for Permanent Residence completed</li>
+          <li>Official birth certificate with certified translation if necessary</li>
+          <li>Marriage certificate / proof of common-law union (cohabitation contract, correspondence, shared financial evidence)</li>
+          <li>Immigration medical exam results (IRCC designated physician)</li>
+          <li>Police certificates from each country of residence (6 months or more since age 18)</li>
+          <li>Proof of any dissolution of prior union (divorce, death of spouse)</li>
+          <li>Strong relationship evidence: photos, communications, visits, money transfers</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 5 — PROCESSING TIMES -->
+<section class="section section-slate">
+  <div class="section-inner">
+    <div class="section-label">Processing Times</div>
+    <h2 class="section-title">Indicative Timelines</h2>
+    <p class="section-lead">Processing times vary by sponsorship category, the beneficiary's country of origin, and IRCC's workload. Here are the average published timelines.</p>
+
+    <table class="delays-table">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Processing Type</th>
+          <th>Average Timeline</th>
+          <th>Government Fees</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Spouse / Partner</strong></td>
+          <td>Inside Canada (Inland)</td>
+          <td class="delay-val">~12 months</td>
+          <td>$1,085 CAD</td>
+        </tr>
+        <tr>
+          <td><strong>Spouse / Partner</strong></td>
+          <td>Outside Canada (Outland)</td>
+          <td class="delay-val">~12–18 months</td>
+          <td>$1,085 CAD</td>
+        </tr>
+        <tr>
+          <td><strong>Dependent Child</strong></td>
+          <td>Inland or Outland</td>
+          <td class="delay-val">~10–14 months</td>
+          <td>$150 CAD</td>
+        </tr>
+        <tr>
+          <td><strong>Parents and Grandparents</strong></td>
+          <td>Outside Canada</td>
+          <td class="delay-val">~24 months</td>
+          <td>$1,085 CAD / person</td>
+        </tr>
+        <tr>
+          <td><strong>Other Family Members</strong></td>
+          <td>Outside Canada</td>
+          <td class="delay-val">Variable</td>
+          <td>Case-dependent</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="note-box">
+      <strong>Important Note:</strong> These timelines are indicative and based on data published by IRCC. They can vary considerably depending on the beneficiary's country of residence, the complexity of the file, and current processing volumes. A complete and well-prepared application helps avoid requests for additional information that prolong timelines. Contact us for a more precise estimate for your situation.
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section">
+  <div style="max-width:640px;margin:0 auto;">
+    <h2>Your Family Deserves to Be Together</h2>
+    <p>Every day of separation matters. Our team supports you from the first consultation through to final approval — with rigor, empathy, and CICC-regulated expertise.</p>
+    <div class="cta-btns">
+      <a href="en.html#evaluation" class="btn-white">Get a Free Case Assessment</a>
+      <a href="en.html#contact" class="btn-outline-white">Contact Us →</a>
+    </div>
+    <p style="margin-top:28px;font-size:.82rem;color:rgba(255,255,255,.6);">Mohamed Rachid Trissia · RCIC · Regulated Canadian Immigration Consultant · 514 558 1541</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:6px;">
+        <div style="width:38px;height:38px;border-radius:10px;background:var(--navy-700);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px;">
+          <img src="assets/images/logo.png" alt="" style="width:100%;height:100%;object-fit:contain;" onerror="this.style.display='none';this.parentElement.innerHTML='🍁';">
+        </div>
+        <div><div style="font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:white;">Pro Immigration</div><div style="font-size:9px;color:var(--gold-400);letter-spacing:.16em;text-transform:uppercase;font-weight:700;">Montréal · Canada</div></div>
+      </div>
+      <p>CICC-regulated firm. Mohamed Rachid Trissia, RCIC, 12+ years of experience.</p>
+      <ul class="footer-contact-list">
+        <li><span>📍</span><span>Montréal, Québec, Canada</span></li>
+        <li><span>✉️</span><span>info@pro-immigration.ca</span></li>
+        <li><span>📞</span><span>514 558 1541</span></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Services</h5>
+      <a href="en-study-permit.html">Study Permit</a>
+      <a href="en-work-permit.html">Work Permit</a>
+      <a href="en-visitor-visa.html">Visitor Visa / Super Visa</a>
+      <a href="en-express-entry.html">Express Entry / Quebec</a>
+      <a href="en-family-sponsorship.html">Family Sponsorship</a>
+      <a href="en-citizenship.html">Canadian Citizenship</a>
+      <a href="en-pr-card.html">PR Card</a>
+      <a href="en-status-restoration.html">Status Restoration</a>
+      <a href="en-refusal-appeals.html">Refusal Appeals</a>
+    </div>
+    <div class="footer-col"><h5>Firm</h5><a href="en.html#cabinet">About</a><a href="en.html#processus">Process</a><a href="en.html#tarifs">Fees</a><a href="en.html#faq">FAQ</a></div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <a href="en.html#evaluation">Assess My Profile</a>
+      <a href="en.html#contact">Write to Us</a>
+      <a href="en-news.html">News</a>
+      <a href="index.html">Français</a>
+      <div style="margin-top:20px;display:inline-flex;align-items:center;gap:8px;background:rgba(200,150,12,.12);border:1px solid rgba(200,150,12,.2);color:var(--gold-300);font-size:11px;font-weight:700;padding:6px 14px;border-radius:999px;">🍁 RCIC · CICC Regulated</div>
+      <div style="margin-top:16px;display:flex;gap:10px;">
+        <a href="https://www.facebook.com/proimmigration" target="_blank" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:rgba(180,200,230,.6);font-size:15px;text-decoration:none;">f</a>
+        <a href="https://www.instagram.com/proimmigration" target="_blank" style="display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:rgba(180,200,230,.6);font-size:15px;text-decoration:none;">◉</a>
+      </div>
+    </div>
+  </div>
+  <div style="border-top:1px solid rgba(255,255,255,.06);padding:22px 28px;max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+    <p style="font-size:11px;color:rgba(180,200,230,.3);">© 2026 Pro Immigration · Montréal, Québec</p>
+    <p style="font-size:11px;color:rgba(180,200,230,.3);">Mohamed Rachid Trissia · RCIC · cicc.ca</p>
+  </div>
+</footer>
+
+<!-- STICKY BOTTOM BAR -->
+<div style="position:fixed;bottom:0;left:0;right:0;z-index:100;background:var(--navy-900);border-top:1px solid rgba(255,255,255,.1);padding:12px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+  <div style="display:flex;gap:20px;align-items:center;">
+    <span style="color:rgba(180,200,230,.7);font-size:13px;">📞 514 558 1541</span>
+    <span style="color:rgba(180,200,230,.7);font-size:13px;">✉️ info@pro-immigration.ca</span>
+  </div>
+  <a href="en.html#tarifs" style="background:linear-gradient(135deg,var(--gold-600),var(--gold-400));color:white;padding:10px 22px;border-radius:10px;font-size:13px;font-weight:600;text-decoration:none;">Book a Consultation →</a>
+</div>
+
+<script>
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('scrolled', window.scrollY > 40);
+  });
+</script>
+</body>
+</html>

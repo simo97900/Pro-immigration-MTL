@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290">
+  <rect width="920" height="290" fill="white"/>
+
+  <!-- ══════════════════════════════════
+       CRIC — gauche (rouge officiel)
+  ══════════════════════════════════ -->
+  <text x="20" y="175"
+    font-family="'Arial Rounded MT Bold','Nunito','Arial Black',Arial,sans-serif"
+    font-weight="900" font-size="160" fill="#CC2229" letter-spacing="-5">CRIC</text>
+
+  <!-- Sous-titres gauche — gris, sans italique -->
+  <text x="22" y="207"
+    font-family="'Arial','Helvetica Neue',Helvetica,sans-serif"
+    font-size="19" fill="#888888" font-weight="400">Consultant réglementé</text>
+  <text x="22" y="230"
+    font-family="'Arial','Helvetica Neue',Helvetica,sans-serif"
+    font-size="19" fill="#888888" font-weight="400">en immigration canadienne</text>
+
+  <!-- ══════════════════════════════════
+       EMBLÈME CENTRAL (centré à x=460)
+  ══════════════════════════════════ -->
+  <g transform="translate(344, 8)">
+    <!-- Anneau extérieur marron foncé -->
+    <circle cx="116" cy="128" r="120" fill="#7A1A1A"/>
+    <!-- Anneau blanc séparateur -->
+    <circle cx="116" cy="128" r="107" fill="white"/>
+    <!-- Fond globe gris clair -->
+    <circle cx="116" cy="128" r="103" fill="#CCCCCC"/>
+
+    <!-- Quadrant haut-droite : rouge foncé -->
+    <path d="M116,128 L116,25 A103,103 0 0,1 219,128 Z" fill="#A02020"/>
+    <!-- Quadrant bas-gauche : rouge foncé -->
+    <path d="M116,128 L116,231 A103,103 0 0,1 13,128 Z" fill="#A02020"/>
+    <!-- Quadrant haut-gauche : gris clair -->
+    <path d="M116,128 L116,25 A103,103 0 0,0 13,128 Z" fill="#D0D0D0"/>
+    <!-- Quadrant bas-droite : gris clair -->
+    <path d="M116,128 L116,231 A103,103 0 0,0 219,128 Z" fill="#D0D0D0"/>
+
+    <!-- Lignes de globe — latitude -->
+    <ellipse cx="116" cy="128" rx="103" ry="34" fill="none" stroke="white" stroke-width="1.4" opacity="0.85"/>
+    <ellipse cx="116" cy="128" rx="103" ry="70" fill="none" stroke="white" stroke-width="1.4" opacity="0.85"/>
+    <!-- Lignes de globe — longitude -->
+    <ellipse cx="116" cy="128" rx="34"  ry="103" fill="none" stroke="white" stroke-width="1.4" opacity="0.85"/>
+    <ellipse cx="116" cy="128" rx="70"  ry="103" fill="none" stroke="white" stroke-width="1.4" opacity="0.85"/>
+    <!-- Axes -->
+    <line x1="116" y1="25"  x2="116" y2="231" stroke="white" stroke-width="1.4" opacity="0.85"/>
+    <line x1="13"  y1="128" x2="219" y2="128" stroke="white" stroke-width="1.4" opacity="0.85"/>
+
+    <!-- Feuille d'érable rouge (centrée, grande) -->
+    <g transform="translate(116, 122)">
+      <path d="
+        M 0,-56
+        L 6.5,-23
+        L 30,-41
+        L 22,-15
+        L 56,-9
+        L 32, 7
+        L 36,30
+        L 15,19
+        L 0, 54
+        L-15,19
+        L-36,30
+        L-32, 7
+        L-56,-9
+        L-22,-15
+        L-30,-41
+        L-6.5,-23 Z"
+        fill="#CC2229"/>
+      <!-- Tige -->
+      <rect x="-5.5" y="50" width="11" height="17" rx="2" fill="#CC2229"/>
+    </g>
+
+    <!-- MC/TM -->
+    <text x="116" y="266"
+      font-family="Arial,Helvetica,sans-serif" font-size="11.5"
+      fill="#AAAAAA" text-anchor="middle" letter-spacing="2.5">MC/TM</text>
+  </g>
+
+  <!-- ══════════════════════════════════
+       RCIC — droite (même rouge officiel)
+  ══════════════════════════════════ -->
+  <text x="602" y="175"
+    font-family="'Arial Rounded MT Bold','Nunito','Arial Black',Arial,sans-serif"
+    font-weight="900" font-size="160" fill="#CC2229" letter-spacing="-5">RCIC</text>
+
+  <!-- Sous-titres droite — gris, sans italique -->
+  <text x="604" y="207"
+    font-family="'Arial','Helvetica Neue',Helvetica,sans-serif"
+    font-size="19" fill="#888888" font-weight="400">Regulated Canadian</text>
+  <text x="604" y="230"
+    font-family="'Arial','Helvetica Neue',Helvetica,sans-serif"
+    font-size="19" fill="#888888" font-weight="400">Immigration Consultant</text>
+</svg>

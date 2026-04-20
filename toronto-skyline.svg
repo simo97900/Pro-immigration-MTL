@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice">
+  <defs>
+    <filter id="glow-cn">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Buildings en blanc/gris clair — contraste fort sur navy foncé -->
+
+  <!-- Far left buildings -->
+  <rect x="0"   y="318" width="55" height="102" fill="white" opacity="0.32"/>
+  <rect x="58"  y="288" width="42" height="132" fill="white" opacity="0.30"/>
+  <rect x="104" y="300" width="38" height="120" fill="white" opacity="0.28"/>
+  <rect x="146" y="265" width="48" height="155" fill="white" opacity="0.34"/>
+  <rect x="198" y="290" width="32" height="130" fill="white" opacity="0.28"/>
+  <rect x="234" y="268" width="52" height="152" fill="white" opacity="0.32"/>
+
+  <!-- Left-center cluster -->
+  <rect x="292" y="248" width="44" height="172" fill="white" opacity="0.35"/>
+  <rect x="340" y="235" width="36" height="185" fill="white" opacity="0.33"/>
+
+  <!-- Rogers Centre dome -->
+  <ellipse cx="415" cy="350" rx="68" ry="22" fill="white" opacity="0.28"/>
+
+  <!-- CN Tower — blanc pur, légèrement plus opaque -->
+  <polygon points="425,420 437,420 440,335 422,335" fill="white" opacity="0.45" filter="url(#glow-cn)"/>
+  <polygon points="421,335 441,335 445,198 417,198" fill="white" opacity="0.45" filter="url(#glow-cn)"/>
+  <polygon points="427,198 435,198 434,114 428,114" fill="white" opacity="0.50" filter="url(#glow-cn)"/>
+  <!-- SkyPod -->
+  <rect x="418" y="96"  width="24" height="20" rx="5" fill="white" opacity="0.60" filter="url(#glow-cn)"/>
+  <rect x="422" y="78"  width="16" height="18" rx="3" fill="white" opacity="0.55"/>
+  <!-- Antenne -->
+  <rect x="429" y="12"  width="4"  height="67" fill="white" opacity="0.55"/>
+  <!-- Lumière rouge sommet -->
+  <circle cx="431" cy="10" r="4" fill="#ff4444" opacity="1" filter="url(#glow-cn)"/>
+
+  <!-- Centre-right buildings -->
+  <rect x="510" y="228" width="50" height="192" fill="white" opacity="0.35"/>
+  <rect x="564" y="248" width="36" height="172" fill="white" opacity="0.30"/>
+  <rect x="605" y="212" width="55" height="208" fill="white" opacity="0.35"/>
+  <rect x="664" y="235" width="42" height="185" fill="white" opacity="0.33"/>
+
+  <!-- Bay street towers -->
+  <rect x="712" y="198" width="48" height="222" fill="white" opacity="0.38"/>
+  <rect x="764" y="218" width="38" height="202" fill="white" opacity="0.33"/>
+  <rect x="806" y="242" width="44" height="178" fill="white" opacity="0.32"/>
+  <rect x="855" y="256" width="36" height="164" fill="white" opacity="0.30"/>
+  <rect x="895" y="268" width="50" height="152" fill="white" opacity="0.28"/>
+  <rect x="950" y="280" width="40" height="140" fill="white" opacity="0.27"/>
+  <rect x="994" y="272" width="36" height="148" fill="white" opacity="0.27"/>
+  <rect x="1034" y="285" width="48" height="135" fill="white" opacity="0.26"/>
+  <rect x="1086" y="295" width="42" height="125" fill="white" opacity="0.25"/>
+  <rect x="1132" y="282" width="38" height="138" fill="white" opacity="0.26"/>
+  <rect x="1175" y="292" width="55" height="128" fill="white" opacity="0.24"/>
+  <rect x="1234" y="304" width="44" height="116" fill="white" opacity="0.23"/>
+  <rect x="1282" y="298" width="50" height="122" fill="white" opacity="0.23"/>
+  <rect x="1336" y="308" width="48" height="112" fill="white" opacity="0.22"/>
+  <rect x="1388" y="315" width="52" height="105" fill="white" opacity="0.22"/>
+
+  <!-- Fenêtres dorées — quelques points lumineux -->
+  <rect x="432" y="298" width="3" height="3" fill="#f5c842" opacity="0.90"/>
+  <rect x="427" y="272" width="2" height="2" fill="#f5c842" opacity="0.80"/>
+  <rect x="720" y="230" width="3" height="3" fill="#f5c842" opacity="0.75"/>
+  <rect x="730" y="252" width="2" height="2" fill="#f5c842" opacity="0.70"/>
+  <rect x="716" y="270" width="3" height="3" fill="#f5c842" opacity="0.70"/>
+  <rect x="618" y="238" width="3" height="3" fill="#f5c842" opacity="0.70"/>
+  <rect x="516" y="258" width="2" height="2" fill="#f5c842" opacity="0.65"/>
+  <rect x="298" y="270" width="2" height="2" fill="#f5c842" opacity="0.65"/>
+
+  <!-- Reflet eau -->
+  <rect x="0" y="398" width="1440" height="22" fill="rgba(255,255,255,0.08)"/>
+</svg>

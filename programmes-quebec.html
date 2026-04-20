@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programmes Québec — Arrima, PSTQ, PEQ, CSQ — Pro Immigration Montréal</title>
+  <meta name="description" content="Immigration au Québec : Arrima, Programme des Travailleurs Qualifiés du Québec (PSTQ), Programme de l'Expérience Québécoise (PEQ), Certificat de Sélection du Québec (CSQ). Consultant CRIC Montréal Mohamed Rachid Trissia.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://pro-immigration.ca/programmes-quebec.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy-950:#030D1F; --navy-900:#0B1E3D; --navy-800:#112B54; --navy-700:#1a3a6b;
+      --navy-600:#2352A0; --navy-500:#2E6BC9; --navy-300:#7EB3F0; --navy-200:#B8D4F8;
+      --navy-100:#DDEEFF; --navy-50:#F0F7FF;
+      --gold-700:#92680A; --gold-600:#B8860B; --gold-500:#C8960C; --gold-400:#E2AA10;
+      --gold-300:#F0C040; --gold-100:#FDF3D7; --gold-50:#FFFDF0;
+      --slate-900:#0F172A; --slate-700:#334155; --slate-600:#475569; --slate-500:#64748B;
+      --slate-400:#94A3B8; --slate-200:#E2E8F0; --slate-100:#F1F5F9; --slate-50:#F8FAFC;
+      /* Québec bleu */
+      --qc-blue: #003087; --qc-blue-light: #0046b8;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--slate-900); background: #fff; line-height: 1.6; }
+    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+    .label, .badge, nav a, .btn { font-family: 'Space Grotesk', sans-serif; }
+
+    /* HEADER */
+    header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: var(--navy-950); border-bottom: 1px solid rgba(255,255,255,0.08);
+      padding: 0 2rem;
+    }
+    .header-inner {
+      max-width: 1280px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 70px; gap: 2rem;
+    }
+    .logo a { text-decoration: none; display: flex; align-items: center; gap: 12px; }
+    .logo-icon { width: 36px; height: 36px; border-radius: 9px; background: var(--navy-700); display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 4px; flex-shrink: 0; }
+    .logo-icon img { width: 100%; height: 100%; object-fit: contain; }
+    .logo-main { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: #fff; line-height: 1.1; }
+    .logo-sub { font-family: 'Space Grotesk', sans-serif; font-size: 0.65rem; color: var(--gold-300); letter-spacing: 0.12em; text-transform: uppercase; }
+    nav { display: flex; align-items: center; gap: 0.25rem; }
+    nav a {
+      color: var(--slate-400); text-decoration: none; font-size: 0.875rem; font-weight: 500;
+      padding: 0.4rem 0.75rem; border-radius: 6px; transition: all 0.2s;
+    }
+    nav a:hover { color: #fff; background: rgba(255,255,255,0.07); }
+    .header-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .btn-eval {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+      color: var(--navy-950); font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700; font-size: 0.82rem; padding: 0.5rem 1.1rem;
+      border-radius: 8px; text-decoration: none; letter-spacing: 0.03em;
+      transition: all 0.2s; white-space: nowrap;
+      box-shadow: 0 2px 8px rgba(200,150,12,0.35);
+    }
+    .btn-eval:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(200,150,12,0.45); }
+    .btn-lang {
+      color: var(--slate-400); font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem; font-weight: 600; text-decoration: none;
+      border: 1px solid rgba(255,255,255,0.15); padding: 0.35rem 0.7rem;
+      border-radius: 6px; transition: all 0.2s;
+    }
+    .btn-lang:hover { color: #fff; border-color: rgba(255,255,255,0.4); }
+
+    /* HERO — Québec */
+    .hero {
+      background: linear-gradient(150deg, #00204a 0%, var(--qc-blue) 50%, #004db3 100%);
+      padding: 130px 2rem 80px; text-align: center; position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 30%, rgba(0,70,184,0.30) 0%, transparent 70%);
+    }
+    /* Quebec flag watermark */
+    .hero-flag-qc {
+      position: absolute; right: 3%; top: 50%; transform: translateY(-50%);
+      width: 200px; height: 133px; opacity: 0.07; pointer-events: none;
+      display: grid; grid-template-columns: 1fr 1px 1fr; grid-template-rows: 1fr 1px 1fr;
+      overflow: hidden; border-radius: 4px; background: #003087;
+    }
+    .hero-flag-qc::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        /* vertical white cross */
+        linear-gradient(to right, transparent 45%, white 45%, white 55%, transparent 55%),
+        linear-gradient(to bottom, transparent 45%, white 45%, white 55%, transparent 55%);
+    }
+    .hero-flag-qc .qc-fleur {
+      position: absolute; font-size: 28px; line-height: 1; color: white;
+    }
+    .hero-flag-qc .qc-f1 { top: 14%; left: 12%; }
+    .hero-flag-qc .qc-f2 { top: 14%; right: 12%; }
+    .hero-flag-qc .qc-f3 { bottom: 14%; left: 12%; }
+    .hero-flag-qc .qc-f4 { bottom: 14%; right: 12%; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: rgba(200,150,12,0.15); border: 1px solid rgba(240,192,64,0.4);
+      color: var(--gold-300); font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem; font-weight: 600; letter-spacing: 0.1em;
+      padding: 0.4rem 1rem; border-radius: 50px; margin-bottom: 1.5rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.2rem, 5vw, 3.5rem); font-weight: 900; color: #fff;
+      line-height: 1.15; margin-bottom: 1.5rem; position: relative;
+    }
+    .hero h1 span { color: var(--gold-300); }
+    .hero-sub {
+      font-size: 1.1rem; color: rgba(180,210,255,0.85); max-width: 640px;
+      margin: 0 auto 2rem; line-height: 1.7; position: relative;
+    }
+    .hero-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin-bottom: 2rem; position: relative; }
+    .hero-tag {
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+      color: var(--navy-200); font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem; padding: 0.3rem 0.8rem; border-radius: 50px;
+    }
+    .hero-cta { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; position: relative; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+      color: var(--navy-950); font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700; font-size: 0.95rem; padding: 0.85rem 2rem;
+      border-radius: 10px; text-decoration: none;
+      box-shadow: 0 4px 20px rgba(200,150,12,0.4); transition: all 0.2s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 28px rgba(200,150,12,0.5); }
+    .btn-secondary {
+      background: transparent; border: 2px solid rgba(255,255,255,0.25);
+      color: #fff; font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600; font-size: 0.95rem; padding: 0.85rem 2rem;
+      border-radius: 10px; text-decoration: none; transition: all 0.2s;
+    }
+    .btn-secondary:hover { border-color: rgba(255,255,255,0.6); background: rgba(255,255,255,0.06); }
+
+    /* MAIN */
+    main { max-width: 1100px; margin: 0 auto; padding: 4rem 2rem 6rem; }
+    .section { margin-bottom: 5rem; }
+    .section-label {
+      font-family: 'Space Grotesk', sans-serif; font-size: 0.75rem; font-weight: 700;
+      letter-spacing: 0.15em; text-transform: uppercase; color: var(--qc-blue);
+      margin-bottom: 0.6rem;
+    }
+    .section h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 700; color: var(--navy-900);
+      margin-bottom: 1rem; line-height: 1.25;
+    }
+    .section-intro { font-size: 1.05rem; color: var(--slate-600); max-width: 720px; margin-bottom: 2.5rem; line-height: 1.7; }
+
+    /* CARDS */
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--slate-50); border: 1px solid var(--slate-200);
+      border-radius: 16px; padding: 1.75rem; transition: all 0.25s;
+    }
+    .card:hover { transform: translateY(-3px); box-shadow: 0 8px 32px rgba(3,13,31,0.1); border-color: var(--navy-200); }
+    .card-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .card h3 { font-size: 1.2rem; font-weight: 700; color: var(--navy-900); margin-bottom: 0.5rem; }
+    .card-badge {
+      display: inline-block; font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em;
+      background: var(--navy-100); color: var(--navy-700);
+      padding: 0.2rem 0.6rem; border-radius: 50px; margin-bottom: 0.75rem;
+    }
+    .card-badge-qc {
+      background: rgba(0,48,135,0.1); color: var(--qc-blue);
+      border: 1px solid rgba(0,48,135,0.2);
+    }
+    .card p { font-size: 0.9rem; color: var(--slate-600); line-height: 1.65; }
+    .card ul { list-style: none; margin-top: 0.75rem; }
+    .card ul li { font-size: 0.88rem; color: var(--slate-600); padding: 0.2rem 0; padding-left: 1.2rem; position: relative; }
+    .card ul li::before { content: '→'; position: absolute; left: 0; color: var(--qc-blue-light); font-size: 0.75rem; }
+
+    /* HIGHLIGHT BOX */
+    .highlight-box {
+      background: linear-gradient(135deg, var(--navy-900), var(--navy-800));
+      border-radius: 16px; padding: 2.5rem; color: #fff; margin: 2.5rem 0;
+    }
+    .highlight-box h3 { font-size: 1.4rem; color: var(--gold-300); margin-bottom: 1rem; }
+    .highlight-box p { color: var(--navy-200); line-height: 1.7; margin-bottom: 0.75rem; }
+    .highlight-box p:last-child { margin-bottom: 0; }
+
+    /* HIGHLIGHT BOX QUÉBEC */
+    .highlight-box-qc {
+      background: linear-gradient(135deg, #001f5e, var(--qc-blue));
+      border-radius: 16px; padding: 2.5rem; color: #fff; margin: 2.5rem 0;
+    }
+    .highlight-box-qc h3 { font-size: 1.4rem; color: var(--gold-300); margin-bottom: 1rem; }
+    .highlight-box-qc p { color: rgba(200,220,255,0.85); line-height: 1.7; margin-bottom: 0.75rem; }
+
+    /* STEPS */
+    .steps { display: grid; gap: 1.25rem; }
+    .step {
+      display: flex; gap: 1.25rem; align-items: flex-start;
+      background: #fff; border: 1px solid var(--slate-200);
+      border-radius: 14px; padding: 1.5rem; transition: all 0.2s;
+    }
+    .step:hover { border-color: rgba(0,48,135,0.3); box-shadow: 0 4px 16px rgba(0,48,135,0.07); }
+    .step-num {
+      flex-shrink: 0; width: 42px; height: 42px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--qc-blue), var(--qc-blue-light));
+      color: #fff; font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700; font-size: 1rem;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .step-content h4 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: var(--navy-900); font-size: 1rem; margin-bottom: 0.35rem; }
+    .step-content p { font-size: 0.9rem; color: var(--slate-600); line-height: 1.6; }
+
+    /* POINTS TABLE */
+    .points-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .points-item {
+      background: rgba(0,48,135,0.05); border: 1px solid rgba(0,48,135,0.12);
+      border-radius: 12px; padding: 1.25rem; text-align: center;
+    }
+    .points-item .pts { font-family: 'Space Grotesk', sans-serif; font-size: 1.8rem; font-weight: 700; color: var(--qc-blue); }
+    .points-item .pts span { font-size: 0.9rem; }
+    .points-item p { font-size: 0.82rem; color: var(--slate-600); margin-top: 0.25rem; line-height: 1.4; }
+
+    /* COMPARE TABLE */
+    .compare-table { width: 100%; border-collapse: collapse; border-radius: 12px; overflow: hidden; margin: 1.5rem 0; }
+    .compare-table th {
+      background: var(--navy-900); color: #fff; font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+      padding: 0.85rem 1.25rem; text-align: left;
+    }
+    .compare-table td {
+      padding: 0.75rem 1.25rem; font-size: 0.875rem; color: var(--slate-700);
+      border-bottom: 1px solid var(--slate-200); background: #fff;
+    }
+    .compare-table tr:nth-child(even) td { background: var(--slate-50); }
+    .compare-table td:first-child { font-weight: 600; color: var(--navy-900); }
+    .badge-yes { color: #16a34a; font-weight: 700; }
+    .badge-no  { color: #dc2626; font-weight: 700; }
+    .badge-cond { color: var(--gold-600); font-weight: 700; }
+
+    /* INFO BOX */
+    .info-box {
+      background: var(--navy-50); border-left: 4px solid var(--qc-blue);
+      border-radius: 0 12px 12px 0; padding: 1.25rem 1.5rem; margin: 1.5rem 0;
+    }
+    .info-box p { font-size: 0.9rem; color: var(--slate-700); line-height: 1.65; }
+    .info-box strong { color: var(--navy-800); }
+
+    /* CTA SECTION */
+    .cta-section {
+      background: linear-gradient(135deg, var(--navy-950), var(--navy-900));
+      border-radius: 20px; padding: 3.5rem 2.5rem; text-align: center;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .cta-section h2 { color: #fff; font-size: 1.9rem; margin-bottom: 1rem; }
+    .cta-section p { color: var(--navy-200); font-size: 1rem; margin-bottom: 2rem; max-width: 560px; margin-left: auto; margin-right: auto; }
+    .cta-price {
+      display: inline-block; font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.85rem; font-weight: 600; color: var(--gold-300);
+      background: rgba(240,192,64,0.1); border: 1px solid rgba(240,192,64,0.3);
+      padding: 0.4rem 1rem; border-radius: 50px; margin-bottom: 1.5rem;
+    }
+    .cta-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+    /* FOOTER */
+    footer { background: var(--navy-950); color: #fff; padding: 4rem 2rem 2rem; }
+    .footer-inner { max-width: 1280px; margin: 0 auto; }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 3rem; margin-bottom: 3rem;
+    }
+    .footer-brand .logo-main { font-size: 1.2rem; margin-bottom: 0.25rem; }
+    .footer-brand .logo-sub { display: block; margin-bottom: 1rem; }
+    .footer-tagline { font-size: 0.85rem; color: var(--slate-400); margin-bottom: 1rem; line-height: 1.6; }
+    .footer-contact p { font-size: 0.85rem; color: var(--slate-400); line-height: 1.8; }
+    .footer-contact a { color: var(--navy-300); text-decoration: none; }
+    .footer-col h4 { font-family: 'Space Grotesk', sans-serif; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate-400); margin-bottom: 1rem; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 0.5rem; }
+    .footer-col ul li a { font-size: 0.875rem; color: var(--slate-400); text-decoration: none; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: #fff; }
+    .footer-badge {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-family: 'Space Grotesk', sans-serif; font-size: 0.75rem; font-weight: 600;
+      color: var(--gold-300); background: rgba(240,192,64,0.1);
+      border: 1px solid rgba(240,192,64,0.25); padding: 0.4rem 0.9rem;
+      border-radius: 50px; margin-top: 1rem;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 1.5rem; display: flex; justify-content: space-between;
+      align-items: center; flex-wrap: wrap; gap: 1rem;
+    }
+    .footer-bottom p { font-size: 0.8rem; color: var(--slate-500); }
+
+    @media (max-width: 900px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      nav { display: none; }
+    }
+    @media (max-width: 600px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .hero { padding: 110px 1.25rem 60px; }
+      main { padding: 3rem 1.25rem 4rem; }
+      .compare-table { font-size: 0.8rem; }
+      .compare-table th, .compare-table td { padding: 0.6rem 0.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="logo">
+      <a href="index.html">
+        <div class="logo-icon"><img src="assets/images/logo.png" alt="Pro Immigration" onerror="this.style.display='none';this.parentElement.innerHTML='🍁';"></div>
+        <div><div class="logo-main">Pro Immigration</div><div class="logo-sub">Montréal · Canada</div></div>
+      </a>
+    </div>
+    <nav>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#processus">Processus</a>
+      <a href="index.html#cabinet">Cabinet</a>
+      <a href="index.html#tarifs">Tarifs</a>
+      <a href="actualites.html">Actualités</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="index.html#tarifs" class="btn-eval">Évaluer mon profil</a>
+      <a href="en.html" class="btn-lang">EN</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <!-- Quebec flag watermark -->
+  <div class="hero-flag-qc">
+    <span class="qc-fleur">⚜</span>
+    <span class="qc-fleur qc-f2">⚜</span>
+    <span class="qc-fleur qc-f3">⚜</span>
+    <span class="qc-fleur qc-f4">⚜</span>
+  </div>
+  <div class="hero-badge">⚜️ Programmes Provinciaux · MIFI Québec</div>
+  <h1>Immigration au Québec<br><span>Arrima · PSTQ · PEQ · CSQ</span></h1>
+  <p class="hero-sub">Le Québec sélectionne ses propres immigrants économiques. Découvrez les voies provinciales pour obtenir votre Certificat de Sélection du Québec (CSQ) et votre résidence permanente.</p>
+  <div class="hero-tags">
+    <span class="hero-tag">Portail Arrima</span>
+    <span class="hero-tag">PSTQ</span>
+    <span class="hero-tag">PEQ Diplômés</span>
+    <span class="hero-tag">PEQ Travailleurs</span>
+    <span class="hero-tag">CSQ</span>
+    <span class="hero-tag">MIFI Québec</span>
+  </div>
+  <div class="hero-cta">
+    <a href="index.html#tarifs" class="btn-primary">Évaluer mon admissibilité — 160$ CAD</a>
+    <a href="entree-express.html" class="btn-secondary">→ Voir Entrée Express (fédéral)</a>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <!-- SECTION 1 : Vue d'ensemble du système québécois -->
+  <section class="section">
+    <p class="section-label">Système québécois</p>
+    <h2>Comment fonctionne la sélection du Québec ?</h2>
+    <p class="section-intro">
+      Le Québec possède une compétence exclusive sur la sélection de ses immigrants économiques, en vertu de l'Accord Canada-Québec de 1991. Le processus se déroule en deux étapes : d'abord la sélection par le MIFI (Certificat de Sélection du Québec — CSQ), puis la résidence permanente fédérale (IRCC). Un profil fort sur les deux niveaux est indispensable.
+    </p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>Sélection provinciale — MIFI Québec</h4>
+          <p>Vous déposez un profil ou une demande auprès du MIFI via le portail Arrima (PSTQ) ou directement (PEQ). Le Québec évalue votre dossier selon sa propre grille de sélection. Si sélectionné, vous recevez un <strong>Certificat de Sélection du Québec (CSQ)</strong>.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>Demande de résidence permanente fédérale — IRCC</h4>
+          <p>Avec votre CSQ en main, vous déposez une demande de résidence permanente auprès d'Immigration, Réfugiés et Citoyenneté Canada (IRCC). L'IRCC procède à la vérification sécuritaire, médicale et criminelle. Un CSQ québécois combiné à un profil Entrée Express ajoute <strong>+600 points CRS</strong> et garantit une ITA rapide.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>Résidence permanente accordée — Établissement au Québec</h4>
+          <p>Une fois la RP obtenue, vous êtes résident permanent du Canada, avec l'obligation de vous établir au Québec (condition du CSQ). Vous pourrez ensuite demander la citoyenneté canadienne après 3 ans de résidence.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <p><strong>Important :</strong> Le CSQ n'est pas un statut de résidence permanente. Il s'agit d'un certificat de sélection qui vous autorise à déposer une demande fédérale. Les deux étapes sont obligatoires. Mohamed Rachid Trissia gère l'ensemble du parcours provincial et fédéral.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 2 : Portail Arrima & PSTQ -->
+  <section class="section">
+    <p class="section-label">Programme principal</p>
+    <h2>Portail Arrima — Programme des Travailleurs Qualifiés du Québec (PSTQ)</h2>
+    <p class="section-intro">
+      Le PSTQ est la principale voie d'immigration économique du Québec pour les travailleurs qualifiés étrangers. Depuis 2019, les candidats créent un profil sur le portail Arrima et attendent une Invitation à Soumettre une Demande (ISD) du MIFI. Le Québec sélectionne ensuite les profils les mieux scorés selon sa grille de sélection.
+    </p>
+
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🖥️</div>
+        <span class="card-badge card-badge-qc">PORTAIL ARRIMA</span>
+        <h3>Fonctionnement du portail Arrima</h3>
+        <p>Arrima est la plateforme numérique du MIFI qui gère la banque de candidatures du PSTQ. Le processus est similaire à Entrée Express au niveau fédéral.</p>
+        <ul>
+          <li>Création d'un profil en ligne sur le portail Arrima (gratuit)</li>
+          <li>Admissibilité minimale requise avant de rejoindre la banque</li>
+          <li>Le MIFI envoie des Invitations à Soumettre une Demande (ISD) par tirage</li>
+          <li>Une fois invité : 60 jours pour soumettre une demande complète</li>
+          <li>Profil valide 12 mois — renouvelable</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon">📋</div>
+        <span class="card-badge card-badge-qc">CRITÈRES D'ADMISSIBILITÉ</span>
+        <h3>Conditions d'accès au PSTQ</h3>
+        <p>Pour rejoindre la banque Arrima, vous devez satisfaire plusieurs conditions préalables obligatoires.</p>
+        <ul>
+          <li>Minimum 1 an d'expérience professionnelle (dans les 5 dernières années)</li>
+          <li>Profession dans une liste d'occupations admises par le Québec</li>
+          <li>Formation équivalente à au moins un DEP ou DES (secondaire 5)</li>
+          <li>Compétences en français ou en anglais suffisantes</li>
+          <li>Fonds de subsistance selon la taille du ménage</li>
+          <li>Intention de s'établir au Québec (hors Montréal valorisé)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon">⚖️</div>
+        <span class="card-badge card-badge-qc">GRILLE DE SÉLECTION</span>
+        <h3>Grille de points québécoise</h3>
+        <p>Le MIFI classe les candidats selon une grille de sélection propre au Québec, différente du CRS fédéral.</p>
+        <ul>
+          <li><strong>Formation :</strong> jusqu'à 26 points (doctorat = maximum)</li>
+          <li><strong>Expérience :</strong> jusqu'à 8 points (domaine et durée)</li>
+          <li><strong>Âge :</strong> jusqu'à 16 points (18–35 ans = maximum)</li>
+          <li><strong>Français oral :</strong> jusqu'à 22 points (niveau 7+ = 16 pts)</li>
+          <li><strong>Séjour/formation au Québec :</strong> jusqu'à 6 points bonus</li>
+          <li><strong>Offre d'emploi validée (AVT) :</strong> jusqu'à 10 points bonus</li>
+          <li><strong>Région hors Montréal :</strong> jusqu'à 8 points bonus</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="points-grid">
+      <div class="points-item">
+        <div class="pts">50+ <span>pts</span></div>
+        <p>Seuil approximatif pour une invitation sans conjoint</p>
+      </div>
+      <div class="points-item">
+        <div class="pts">22 <span>pts</span></div>
+        <p>Points maximum pour le français oral (CLB 9+)</p>
+      </div>
+      <div class="points-item">
+        <div class="pts">26 <span>pts</span></div>
+        <p>Points maximum pour la formation (doctorat)</p>
+      </div>
+      <div class="points-item">
+        <div class="pts">10 <span>pts</span></div>
+        <p>Bonus pour une offre d'emploi validée (AVT)</p>
+      </div>
+    </div>
+
+    <div class="highlight-box-qc">
+      <h3>⚜️ Stratégie PSTQ — Maximiser vos points</h3>
+      <p>Les tirages Arrima sont compétitifs. Mohamed Rachid Trissia analyse votre score potentiel et identifie les leviers d'optimisation : amélioration du français (TEF Canada), offre d'emploi au Québec (EIMT requis pour AVT), formation complémentaire au Québec ou déclaration d'intention de s'établir hors Montréal.</p>
+      <p>Une stratégie bien préparée peut faire la différence entre attendre plusieurs années et recevoir une invitation dès les premiers tirages.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 3 : PEQ -->
+  <section class="section">
+    <p class="section-label">Voie accélérée</p>
+    <h2>Programme de l'Expérience Québécoise (PEQ)</h2>
+    <p class="section-intro">
+      Le PEQ est la voie d'immigration la plus rapide offerte par le Québec. Il s'adresse spécifiquement aux personnes qui ont déjà étudié ou travaillé au Québec. Contrairement au PSTQ, le PEQ ne passe pas par Arrima — les candidats admissibles déposent directement leur demande de CSQ.
+    </p>
+
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">🎓</div>
+        <span class="card-badge card-badge-qc">PEQ DIPLÔMÉS</span>
+        <h3>Volet Diplômés du Québec</h3>
+        <p>Pour les étudiants étrangers qui ont obtenu un diplôme québécois reconnu.</p>
+        <ul>
+          <li>Diplôme d'un établissement d'enseignement désigné au Québec</li>
+          <li>Niveaux acceptés : DEP, AEC, DEC, baccalauréat, maîtrise, doctorat</li>
+          <li>Au moins 2 ans de formation à temps plein (sauf DEP : 900h min.)</li>
+          <li>Français niveau 5 (oral) — test TEF ou TCF exigé</li>
+          <li>Délai de dépôt : dans les 36 mois suivant l'obtention du diplôme</li>
+          <li>Pas d'expérience de travail requise</li>
+          <li>CSQ délivré en quelques semaines à 2 mois</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon">💼</div>
+        <span class="card-badge card-badge-qc">PEQ TRAVAILLEURS</span>
+        <h3>Volet Travailleurs Temporaires</h3>
+        <p>Pour les travailleurs temporaires qui ont accumulé de l'expérience en emploi qualifié au Québec.</p>
+        <ul>
+          <li>24 mois d'expérience de travail admissible au Québec dans les 48 derniers mois</li>
+          <li>Expérience dans une profession de la liste CNP TEER 0, 1, 2 ou 3</li>
+          <li>Français niveau 7 (oral) — test TEF ou TCF Canada obligatoire</li>
+          <li>Permis de travail valide ou travailleur désigné</li>
+          <li>Aucune limite de quota — dépôt direct sans invitation</li>
+          <li>CSQ délivré généralement en 3 à 6 mois</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-icon">✅</div>
+        <span class="card-badge card-badge-qc">AVANTAGES PEQ</span>
+        <h3>Pourquoi le PEQ est si avantageux</h3>
+        <p>Le PEQ est considéré comme la voie de résidence permanente la plus directe et prévisible au Québec.</p>
+        <ul>
+          <li><strong>Pas de tirage :</strong> aucune invitation nécessaire, dépôt direct</li>
+          <li><strong>Délais réduits :</strong> CSQ souvent émis en 1–3 mois pour les diplômés</li>
+          <li><strong>Aucun quota annuel</strong> sur le nombre de demandes traitées</li>
+          <li><strong>Compatible EE :</strong> CSQ PEQ + profil Entrée Express actif = ITA garantie (+600 pts)</li>
+          <li><strong>Moins de documents</strong> que le PSTQ : dossier allégé</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="info-box">
+      <p><strong>Conseil de Me Trissia :</strong> Si vous êtes étudiant international au Québec ou titulaire d'un permis de travail, le PEQ est souvent la stratégie la plus rapide pour obtenir votre résidence permanente. Nous préparons votre dossier PEQ en parallèle de votre profil Entrée Express pour déclencher les deux voies simultanément.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 4 : Comparaison PSTQ vs PEQ -->
+  <section class="section">
+    <p class="section-label">Comparaison</p>
+    <h2>PSTQ vs PEQ — Quelle voie vous convient ?</h2>
+    <p class="section-intro">
+      Choisir entre le PSTQ (Arrima) et le PEQ dépend de votre situation personnelle : avez-vous étudié ou travaillé au Québec ? Maîtrisez-vous le français ? Quelle est la durée de traitement acceptable pour votre projet ?
+    </p>
+
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Critère</th>
+          <th>PSTQ — Arrima</th>
+          <th>PEQ Diplômés</th>
+          <th>PEQ Travailleurs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Expérience au Québec requise</td>
+          <td><span class="badge-no">Non obligatoire</span></td>
+          <td><span class="badge-no">Non (diplôme suffit)</span></td>
+          <td><span class="badge-yes">Oui — 24 mois</span></td>
+        </tr>
+        <tr>
+          <td>Diplôme québécois requis</td>
+          <td><span class="badge-no">Non</span></td>
+          <td><span class="badge-yes">Oui — obligatoire</span></td>
+          <td><span class="badge-no">Non</span></td>
+        </tr>
+        <tr>
+          <td>Niveau de français requis</td>
+          <td>Variable (atout majeur)</td>
+          <td>Niveau 5 (oral)</td>
+          <td>Niveau 7 (oral)</td>
+        </tr>
+        <tr>
+          <td>Invitation requise</td>
+          <td><span class="badge-yes">Oui — via Arrima</span></td>
+          <td><span class="badge-no">Non — dépôt direct</span></td>
+          <td><span class="badge-no">Non — dépôt direct</span></td>
+        </tr>
+        <tr>
+          <td>Délai moyen CSQ</td>
+          <td>12–24 mois</td>
+          <td>1–3 mois</td>
+          <td>3–6 mois</td>
+        </tr>
+        <tr>
+          <td>Offre d'emploi requise</td>
+          <td><span class="badge-no">Non (bonus si oui)</span></td>
+          <td><span class="badge-no">Non</span></td>
+          <td><span class="badge-no">Non</span></td>
+        </tr>
+        <tr>
+          <td>Quota annuel</td>
+          <td><span class="badge-yes">Oui — limité</span></td>
+          <td><span class="badge-no">Non</span></td>
+          <td><span class="badge-no">Non</span></td>
+        </tr>
+        <tr>
+          <td>Compatible Entrée Express</td>
+          <td><span class="badge-yes">Oui (+600 pts CRS)</span></td>
+          <td><span class="badge-yes">Oui (+600 pts CRS)</span></td>
+          <td><span class="badge-yes">Oui (+600 pts CRS)</span></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="highlight-box">
+      <h3>🎯 La stratégie combinée — Québec + Fédéral</h3>
+      <p>La stratégie la plus efficace pour les candidats ayant un lien avec le Québec consiste à combiner une demande de CSQ (PEQ ou PSTQ) avec un profil Entrée Express actif. Dès réception du CSQ, la désignation provinciale (PNP-Québec) ajoute automatiquement <strong>+600 points CRS</strong> — garantissant une ITA au prochain tirage Entrée Express.</p>
+      <p>Mohamed Rachid Trissia coordonne les deux démarches simultanément pour maximiser la rapidité et minimiser les risques de refus.</p>
+    </div>
+  </section>
+
+  <!-- SECTION 5 : Notre accompagnement -->
+  <section class="section">
+    <p class="section-label">Accompagnement</p>
+    <h2>Notre processus d'accompagnement — Programmes Québec</h2>
+    <p class="section-intro">
+      De l'analyse de votre admissibilité à la remise du CSQ, Mohamed Rachid Trissia, consultant CRIC inscrit au MIFI Québec (No. 11450), vous accompagne à chaque étape avec rigueur et transparence.
+    </p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-content">
+          <h4>Analyse de votre profil et détermination du programme optimal</h4>
+          <p>Évaluation complète de votre situation : diplômes, expérience de travail au Québec, niveau de français, liens avec le Québec, situation familiale. Détermination du programme le plus adapté (PSTQ, PEQ diplômés ou PEQ travailleurs) et estimation du score selon la grille québécoise. Analyse de la stratégie combinée Québec + Entrée Express.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-content">
+          <h4>Préparation du dossier et optimisation du profil Arrima</h4>
+          <p>Pour le PSTQ : création du profil Arrima optimisé, collecte et vérification de tous les documents justificatifs, calcul précis du score selon la grille MIFI, recommandations pour améliorer le score (tests TEF, formation complémentaire, offre d'emploi). Pour le PEQ : vérification de l'admissibilité stricte et préparation du dossier complet de demande directe.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-content">
+          <h4>Dépôt de la demande de CSQ et suivi MIFI</h4>
+          <p>Soumission sécurisée du dossier auprès du MIFI. Suivi régulier de l'état de la demande. Réponse aux demandes d'informations supplémentaires du MIFI dans les délais impartis. Gestion des éventuelles convocations à un entretien. Notification immédiate dès réception du CSQ.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-content">
+          <h4>CSQ obtenu — Demande fédérale de résidence permanente (e-APR)</h4>
+          <p>Dès réception du CSQ, mise à jour du profil Entrée Express (PNP-Québec +600 pts CRS), reception de l'ITA fédérale. Préparation complète du dossier e-APR : formulaires IMM, biométrie, médical, casier judiciaire, traductions certifiées. Vérification finale et soumission à IRCC dans le délai de 60 jours. Suivi jusqu'à la confirmation de résidence permanente.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>Prêt à obtenir votre sélection du Québec ?</h2>
+    <p>Mohamed Rachid Trissia, CRIC inscrit MIFI Québec No. 11450, analyse votre profil et définit la stratégie québécoise et fédérale la plus efficace pour votre situation.</p>
+    <div class="cta-price">Consultation initiale — 160$ CAD · Analyse complète PSTQ + PEQ + Entrée Express</div>
+    <div class="cta-buttons">
+      <a href="index.html#tarifs" class="btn-primary">Évaluer mon admissibilité — 160$ CAD</a>
+      <a href="index.html#contact" class="btn-secondary">Poser une question</a>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" style="text-decoration:none;display:flex;align-items:center;gap:12px;margin-bottom:4px;">
+          <div style="width:36px;height:36px;border-radius:9px;background:var(--navy-700);display:flex;align-items:center;justify-content:center;overflow:hidden;padding:4px;flex-shrink:0;">
+            <img src="assets/images/logo.png" alt="Pro Immigration" style="width:100%;height:100%;object-fit:contain;" onerror="this.style.display='none';this.parentElement.innerHTML='⚜️';">
+          </div>
+          <div><div class="logo-main">Pro Immigration</div><div class="logo-sub">Montréal · Canada</div></div>
+        </a>
+        <p class="footer-tagline">15+ ans d'expérience en immigration canadienne. Consultant Réglementé en Immigration Canadienne (CRIC), membre CCIC R420535. Inscrit MIFI Québec No. 11450.</p>
+        <div class="footer-contact">
+          <p>6000 Chem. De La Côte-Des-Neiges #240<br>Montréal, QC H3S 1Z8</p>
+          <p><a href="tel:+15145581541">+1 514 558-1541</a></p>
+          <p><a href="mailto:info@pro-immigration.ca">info@pro-immigration.ca</a></p>
+        </div>
+        <div class="footer-badge">⚜️ Inscrit MIFI Québec No. 11450</div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="entree-express.html">Entrée Express (fédéral)</a></li>
+          <li><a href="programmes-quebec.html">Programmes Québec</a></li>
+          <li><a href="residence-permanente.html">Résidence Permanente</a></li>
+          <li><a href="citoyennete.html">Citoyenneté</a></li>
+          <li><a href="recours-refus.html">Recours & Refus</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Cabinet</h4>
+        <ul>
+          <li><a href="index.html#cabinet">À propos</a></li>
+          <li><a href="index.html#processus">Notre processus</a></li>
+          <li><a href="index.html#tarifs">Tarifs</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="index.html#contact">Formulaire de contact</a></li>
+          <li><a href="tel:+15145581541">+1 514 558-1541</a></li>
+          <li><a href="mailto:info@pro-immigration.ca">info@pro-immigration.ca</a></li>
+          <li><a href="index.html#tarifs">Réserver une consultation</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Pro Immigration Montréal — Mohamed Rachid Trissia, CRIC. Tous droits réservés.</p>
+      <p>MIFI Québec No. 11450 · CCIC R420535</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
